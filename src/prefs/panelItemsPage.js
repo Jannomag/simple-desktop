@@ -128,6 +128,14 @@ export function addPanelItemsPage({
     addIcon(quickSettingsIconSpacingRow, 'simple-taskbar-item-spacing-symbolic');
     addIcon(panelButtonCornerRadiusRow, 'simple-taskbar-corner-radius-symbolic');
     panelGroup.add(addIcon(followAppHighlightSwitch, 'simple-taskbar-highlight-symbolic'));
+    const subtleScreenIndicatorsSwitch = createSwitchRow(settings, {
+        key: 'subtle-screen-indicators',
+        title: _('Subtle Screen Sharing Indicators'),
+    }, connectSettings);
+    subtleScreenIndicatorsSwitch.tooltip_text = _(
+        'Show the screen sharing and recording indicators as coloured icons instead of a filled button'
+    );
+    panelGroup.add(addIcon(subtleScreenIndicatorsSwitch, 'screen-shared-symbolic'));
     const syncPanelButtonPaddingSensitivity = () => {
         panelGroup.group.visible = !settings.get_boolean('windows-xp-theme-enabled');
         panelButtonCornerRadiusRow.visible = !settings.get_boolean(panelButtonsFollowAppHighlightKey(settings));

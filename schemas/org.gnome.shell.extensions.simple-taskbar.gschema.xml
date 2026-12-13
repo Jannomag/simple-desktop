@@ -1113,6 +1113,10 @@
       <summary>Spacing between Quick Settings status icons</summary>
       <description>Use -1 for the GNOME default or 0 through 20 for an explicit pixel value; ignored while the Windows XP Theme is enabled</description>
     </key>
+    <key name="subtle-screen-indicators" type="b">
+      <default>true</default>
+      <summary>Show the screen sharing and recording indicators as tinted icons without a filled background</summary>
+    </key>
     <key name="start-button-padding" type="i">
       <range min="0" max="20"/>
       <default>2</default>

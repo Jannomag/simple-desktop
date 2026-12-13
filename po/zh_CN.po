@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 00:57+0000\n"
+"POT-Creation-Date: 2026-12-13 21:08+0000\n"
 "PO-Revision-Date: 2026-08-08 22:01+0800\n"
 "Last-Translator: adogecheems <adogecheems@outlook.com>\n"
 "Language-Team: Chinese (simplified) <master@mmoe.work>\n"
@@ -2051,17 +2051,17 @@ msgstr "在浅色模式下展示边框"
 msgid "Middle"
 msgstr "中间"
 
-#: src/prefs/panelItemOrderRows.js:10 src/prefs/panelItemsPage.js:385
+#: src/prefs/panelItemOrderRows.js:10 src/prefs/panelItemsPage.js:393
 #: src/prefs/dockItemsPage.js:123
 msgid "Left Items"
 msgstr "左侧项目"
 
-#: src/prefs/panelItemOrderRows.js:11 src/prefs/panelItemsPage.js:385
+#: src/prefs/panelItemOrderRows.js:11 src/prefs/panelItemsPage.js:393
 #: src/prefs/dockItemsPage.js:123
 msgid "Center Items"
 msgstr "居中项目"
 
-#: src/prefs/panelItemOrderRows.js:12 src/prefs/panelItemsPage.js:385
+#: src/prefs/panelItemOrderRows.js:12 src/prefs/panelItemsPage.js:393
 #: src/prefs/dockItemsPage.js:123
 msgid "Right Items"
 msgstr "右侧项目"
@@ -2102,172 +2102,182 @@ msgstr ""
 "为时钟、快捷设置和扩展指示器应用与应用程序图标相同的悬停高亮样式、大小和圆角"
 "半径"
 
-#: src/prefs/panelItemsPage.js:150
+#: src/prefs/panelItemsPage.js:133
+msgid "Subtle Screen Sharing Indicators"
+msgstr "简洁的屏幕共享指示器"
+
+#: src/prefs/panelItemsPage.js:136
+msgid ""
+"Show the screen sharing and recording indicators as coloured icons instead "
+"of a filled button"
+msgstr "将屏幕共享和录制指示器显示为彩色图标，而不是填充的按钮"
+
+#: src/prefs/panelItemsPage.js:158
 msgid "Tray Icon Arrow"
 msgstr "托盘图标箭头"
 
-#: src/prefs/panelItemsPage.js:151 src/prefs/panelItemsPage.js:373
-#: src/prefs/panelItemsPage.js:375
+#: src/prefs/panelItemsPage.js:159 src/prefs/panelItemsPage.js:381
+#: src/prefs/panelItemsPage.js:383
 msgid "Gather application tray icons behind a taskbar arrow"
 msgstr "将应用托盘图标收纳到任务栏箭头后"
 
-#: src/prefs/panelItemsPage.js:154
+#: src/prefs/panelItemsPage.js:162
 msgid "Focused Application"
 msgstr "焦点应用程序"
 
-#: src/prefs/panelItemsPage.js:155
+#: src/prefs/panelItemsPage.js:163
 msgid "Icon and name of the application in focus"
 msgstr "焦点应用程序的图标和名称"
 
-#: src/prefs/panelItemsPage.js:158
+#: src/prefs/panelItemsPage.js:166
 msgid "Folder Menu"
 msgstr "文件夹菜单"
 
-#: src/prefs/panelItemsPage.js:159
+#: src/prefs/panelItemsPage.js:167
 msgid "Selected folder shortcuts"
 msgstr "所选文件夹快捷方式"
 
-#: src/prefs/panelItemsPage.js:162
+#: src/prefs/panelItemsPage.js:170
 msgid "Modules"
 msgstr "模块"
 
-#: src/prefs/panelItemsPage.js:170
+#: src/prefs/panelItemsPage.js:178
 msgid "Application Volume Mixer"
 msgstr "应用音量混成器"
 
-#: src/prefs/panelItemsPage.js:171
+#: src/prefs/panelItemsPage.js:179
 msgid "Add per-application volume controls to Quick Settings"
 msgstr "在快速设置中添加一个按应用区分的音量控制器"
 
-#: src/prefs/panelItemsPage.js:186
+#: src/prefs/panelItemsPage.js:194
 msgid "Folder Menu Location"
 msgstr "文件夹菜单位置"
 
-#: src/prefs/panelItemsPage.js:190 src/prefs/startMenuPage.js:136
+#: src/prefs/panelItemsPage.js:198 src/prefs/startMenuPage.js:136
 msgid "Choose…"
 msgstr "选择…"
 
-#: src/prefs/panelItemsPage.js:205
+#: src/prefs/panelItemsPage.js:213
 msgid "No folder selected"
 msgstr "未选择文件夹"
 
-#: src/prefs/panelItemsPage.js:260 src/prefs/panelItemsPage.js:388
+#: src/prefs/panelItemsPage.js:268 src/prefs/panelItemsPage.js:396
 msgid "Left Box"
 msgstr "左侧框"
 
-#: src/prefs/panelItemsPage.js:261 src/prefs/panelItemsPage.js:267
-#: src/prefs/panelItemsPage.js:273
+#: src/prefs/panelItemsPage.js:269 src/prefs/panelItemsPage.js:275
+#: src/prefs/panelItemsPage.js:281
 msgid "Other GNOME Shell and extension items"
 msgstr "其他 GNOME Shell 与扩展项目"
 
-#: src/prefs/panelItemsPage.js:266 src/prefs/panelItemsPage.js:388
+#: src/prefs/panelItemsPage.js:274 src/prefs/panelItemsPage.js:396
 msgid "Center Box"
 msgstr "中间框"
 
-#: src/prefs/panelItemsPage.js:272 src/prefs/panelItemsPage.js:388
+#: src/prefs/panelItemsPage.js:280 src/prefs/panelItemsPage.js:396
 msgid "Right Box"
 msgstr "右侧框"
 
-#: src/prefs/panelItemsPage.js:286 src/prefs/startMenuPage.js:436
+#: src/prefs/panelItemsPage.js:294 src/prefs/startMenuPage.js:436
 msgid "Start Button"
 msgstr "开始按钮"
 
-#: src/prefs/panelItemsPage.js:287 src/prefs/dockItemsPage.js:61
+#: src/prefs/panelItemsPage.js:295 src/prefs/dockItemsPage.js:61
 msgid "Opens the Start menu or the GNOME app grid"
 msgstr "打开开始菜单或 GNOME 应用程序网格"
 
-#: src/prefs/panelItemsPage.js:294
+#: src/prefs/panelItemsPage.js:302
 msgid "Activities"
 msgstr "活动"
 
-#: src/prefs/panelItemsPage.js:295
+#: src/prefs/panelItemsPage.js:303
 msgid "GNOME workspace overview button"
 msgstr "GNOME 工作区概览按钮"
 
-#: src/prefs/panelItemsPage.js:307 src/prefs/dockItemsPage.js:67
+#: src/prefs/panelItemsPage.js:315 src/prefs/dockItemsPage.js:67
 #: src/startMenu/startButtonController.js:814
 msgid "Applications"
 msgstr "应用程序"
 
-#: src/prefs/panelItemsPage.js:308 src/prefs/panelItemsPage.js:378
+#: src/prefs/panelItemsPage.js:316 src/prefs/panelItemsPage.js:386
 msgid "Taskbar applications"
 msgstr "任务栏应用"
 
-#: src/prefs/panelItemsPage.js:333
+#: src/prefs/panelItemsPage.js:341
 msgid "System Menu"
 msgstr "系统菜单"
 
-#: src/prefs/panelItemsPage.js:334
+#: src/prefs/panelItemsPage.js:342
 msgid "Quick Settings, volume, network, and power"
 msgstr "快速设置、音量、网络与电源"
 
-#: src/prefs/panelItemsPage.js:340
+#: src/prefs/panelItemsPage.js:348
 msgid "Clock"
 msgstr "时钟"
 
-#: src/prefs/panelItemsPage.js:347
+#: src/prefs/panelItemsPage.js:355
 msgid "Show Desktop Button"
 msgstr "显示桌面按钮"
 
-#: src/prefs/panelItemsPage.js:348
+#: src/prefs/panelItemsPage.js:356
 msgid "Minimize or restore all windows"
 msgstr "最小化或恢复所有窗口"
 
-#: src/prefs/panelItemsPage.js:366
+#: src/prefs/panelItemsPage.js:374
 msgid ""
 "Space between taskbar buttons. Auto uses Just Perfection’s value when it is "
 "configured, otherwise 3 px"
 msgstr ""
 "任务栏按钮之间的间距。自动在配置了 Just Perfection 时使用其值，否则为 3 px"
 
-#: src/prefs/panelItemsPage.js:367
+#: src/prefs/panelItemsPage.js:375
 msgid ""
 "Space between panel buttons. Auto uses Just Perfection’s value when it is "
 "configured, otherwise 3 px"
 msgstr ""
 "面板按钮之间的间距。自动在配置了 Just Perfection 时使用其值，否则为 3 px"
 
-#: src/prefs/panelItemsPage.js:370
+#: src/prefs/panelItemsPage.js:378
 msgid "Rounding of the clock, Quick Settings and other taskbar item highlights"
 msgstr "时钟、快捷设置和其他任务栏项目高亮的圆角"
 
-#: src/prefs/panelItemsPage.js:371
+#: src/prefs/panelItemsPage.js:379
 msgid "Rounding of the clock, Quick Settings and other panel item highlights"
 msgstr "时钟、快捷设置和其他面板项目高亮的圆角"
 
-#: src/prefs/panelItemsPage.js:373 src/prefs/panelItemsPage.js:376
+#: src/prefs/panelItemsPage.js:381 src/prefs/panelItemsPage.js:384
 msgid "Gather application tray icons behind a panel arrow"
 msgstr "将应用程序托盘图标收纳到面板箭头后面"
 
-#: src/prefs/panelItemsPage.js:378
+#: src/prefs/panelItemsPage.js:386
 msgid "Panel applications"
 msgstr "面板应用程序"
 
-#: src/prefs/panelItemsPage.js:384 src/prefs/dockItemsPage.js:122
+#: src/prefs/panelItemsPage.js:392 src/prefs/dockItemsPage.js:122
 msgid "Top Items"
 msgstr "顶部项目"
 
-#: src/prefs/panelItemsPage.js:384 src/prefs/dockItemsPage.js:122
+#: src/prefs/panelItemsPage.js:392 src/prefs/dockItemsPage.js:122
 msgid "Middle Items"
 msgstr "中间项目"
 
-#: src/prefs/panelItemsPage.js:384 src/prefs/dockItemsPage.js:122
+#: src/prefs/panelItemsPage.js:392 src/prefs/dockItemsPage.js:122
 msgid "Bottom Items"
 msgstr "底部项目"
 
-#: src/prefs/panelItemsPage.js:387
+#: src/prefs/panelItemsPage.js:395
 msgid "Top Box"
 msgstr "顶部框"
 
-#: src/prefs/panelItemsPage.js:387
+#: src/prefs/panelItemsPage.js:395
 msgid "Middle Box"
 msgstr "中间框"
 
-#: src/prefs/panelItemsPage.js:387
+#: src/prefs/panelItemsPage.js:395
 msgid "Bottom Box"
 msgstr "底部框"
 
-#: src/prefs/panelItemsPage.js:617 src/prefs/panelItemOptionRows.js:156
+#: src/prefs/panelItemsPage.js:625 src/prefs/panelItemOptionRows.js:156
 msgid "Needs the top or bottom position"
 msgstr "需要顶部或底部位置"
 

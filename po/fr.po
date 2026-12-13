@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 00:57+0000\n"
+"POT-Creation-Date: 2026-12-13 21:08+0000\n"
 "PO-Revision-Date: 2026-08-03 10:20+0200\n"
 "Last-Translator: Tahomaru <>\n"
 "Language-Team: French\n"
@@ -1679,7 +1679,8 @@ msgstr "Arrêter les fenêtres au Dock"
 
 #: src/prefs/dockBehaviorGroup.js:25
 msgid "Dragged windows stop at the Dock’s edge instead of sliding behind it"
-msgstr "Les fenêtres déplacées s’arrêtent au bord du Dock au lieu de glisser derrière"
+msgstr ""
+"Les fenêtres déplacées s’arrêtent au bord du Dock au lieu de glisser derrière"
 
 #: src/prefs/dockBehaviorGroup.js:29
 msgid "Choose when the Dock hides and how it is revealed"
@@ -2183,17 +2184,17 @@ msgstr "Afficher la bordure en mode clair"
 msgid "Middle"
 msgstr "Centre"
 
-#: src/prefs/panelItemOrderRows.js:10 src/prefs/panelItemsPage.js:385
+#: src/prefs/panelItemOrderRows.js:10 src/prefs/panelItemsPage.js:393
 #: src/prefs/dockItemsPage.js:123
 msgid "Left Items"
 msgstr "Éléments à gauche"
 
-#: src/prefs/panelItemOrderRows.js:11 src/prefs/panelItemsPage.js:385
+#: src/prefs/panelItemOrderRows.js:11 src/prefs/panelItemsPage.js:393
 #: src/prefs/dockItemsPage.js:123
 msgid "Center Items"
 msgstr "Éléments au centre"
 
-#: src/prefs/panelItemOrderRows.js:12 src/prefs/panelItemsPage.js:385
+#: src/prefs/panelItemOrderRows.js:12 src/prefs/panelItemsPage.js:393
 #: src/prefs/dockItemsPage.js:123
 msgid "Right Items"
 msgstr "Éléments à droite"
@@ -2235,120 +2236,130 @@ msgstr ""
 "le style de surbrillance au survol, la taille et le rayon des coins des "
 "icônes d’applications"
 
-#: src/prefs/panelItemsPage.js:150
+#: src/prefs/panelItemsPage.js:133
+msgid "Subtle Screen Sharing Indicators"
+msgstr "Indicateurs discrets de partage d’écran"
+
+#: src/prefs/panelItemsPage.js:136
+msgid ""
+"Show the screen sharing and recording indicators as coloured icons instead "
+"of a filled button"
+msgstr "Afficher les indicateurs de partage et d’enregistrement d’écran sous forme d’icônes colorées au lieu d’un bouton plein"
+
+#: src/prefs/panelItemsPage.js:158
 msgid "Tray Icon Arrow"
 msgstr "Flèche des icônes de la zone de notification"
 
-#: src/prefs/panelItemsPage.js:151 src/prefs/panelItemsPage.js:373
-#: src/prefs/panelItemsPage.js:375
+#: src/prefs/panelItemsPage.js:159 src/prefs/panelItemsPage.js:381
+#: src/prefs/panelItemsPage.js:383
 msgid "Gather application tray icons behind a taskbar arrow"
 msgstr ""
 "Regrouper les icônes de notification des applications derrière une flèche de "
 "la barre des tâches"
 
-#: src/prefs/panelItemsPage.js:154
+#: src/prefs/panelItemsPage.js:162
 msgid "Focused Application"
 msgstr "Application active"
 
-#: src/prefs/panelItemsPage.js:155
+#: src/prefs/panelItemsPage.js:163
 msgid "Icon and name of the application in focus"
 msgstr "Icône et nom de l’application active"
 
-#: src/prefs/panelItemsPage.js:158
+#: src/prefs/panelItemsPage.js:166
 msgid "Folder Menu"
 msgstr "Menu Dossier"
 
-#: src/prefs/panelItemsPage.js:159
+#: src/prefs/panelItemsPage.js:167
 msgid "Selected folder shortcuts"
 msgstr "Raccourcis de dossiers sélectionnés"
 
-#: src/prefs/panelItemsPage.js:162
+#: src/prefs/panelItemsPage.js:170
 msgid "Modules"
 msgstr "Modules"
 
-#: src/prefs/panelItemsPage.js:170
+#: src/prefs/panelItemsPage.js:178
 msgid "Application Volume Mixer"
 msgstr "Mélangeur de volume des applications"
 
-#: src/prefs/panelItemsPage.js:171
+#: src/prefs/panelItemsPage.js:179
 msgid "Add per-application volume controls to Quick Settings"
 msgstr "Ajoute le contrôle du volume par application aux paramètres rapides"
 
-#: src/prefs/panelItemsPage.js:186
+#: src/prefs/panelItemsPage.js:194
 msgid "Folder Menu Location"
 msgstr "Emplacement du menu dossier"
 
-#: src/prefs/panelItemsPage.js:190 src/prefs/startMenuPage.js:136
+#: src/prefs/panelItemsPage.js:198 src/prefs/startMenuPage.js:136
 msgid "Choose…"
 msgstr "Sélectionner…"
 
-#: src/prefs/panelItemsPage.js:205
+#: src/prefs/panelItemsPage.js:213
 msgid "No folder selected"
 msgstr "Aucun dossier sélectionné"
 
-#: src/prefs/panelItemsPage.js:260 src/prefs/panelItemsPage.js:388
+#: src/prefs/panelItemsPage.js:268 src/prefs/panelItemsPage.js:396
 msgid "Left Box"
 msgstr "Boîte de gauche"
 
-#: src/prefs/panelItemsPage.js:261 src/prefs/panelItemsPage.js:267
-#: src/prefs/panelItemsPage.js:273
+#: src/prefs/panelItemsPage.js:269 src/prefs/panelItemsPage.js:275
+#: src/prefs/panelItemsPage.js:281
 msgid "Other GNOME Shell and extension items"
 msgstr "Autres éléments de GNOME Shell et des extensions"
 
-#: src/prefs/panelItemsPage.js:266 src/prefs/panelItemsPage.js:388
+#: src/prefs/panelItemsPage.js:274 src/prefs/panelItemsPage.js:396
 msgid "Center Box"
 msgstr "Boîte du centre"
 
-#: src/prefs/panelItemsPage.js:272 src/prefs/panelItemsPage.js:388
+#: src/prefs/panelItemsPage.js:280 src/prefs/panelItemsPage.js:396
 msgid "Right Box"
 msgstr "Boîte de droite"
 
-#: src/prefs/panelItemsPage.js:286 src/prefs/startMenuPage.js:436
+#: src/prefs/panelItemsPage.js:294 src/prefs/startMenuPage.js:436
 msgid "Start Button"
 msgstr "Bouton démarrer"
 
-#: src/prefs/panelItemsPage.js:287 src/prefs/dockItemsPage.js:61
+#: src/prefs/panelItemsPage.js:295 src/prefs/dockItemsPage.js:61
 msgid "Opens the Start menu or the GNOME app grid"
 msgstr "Ouvre le menu démarrer ou la grille d’applications de GNOME"
 
-#: src/prefs/panelItemsPage.js:294
+#: src/prefs/panelItemsPage.js:302
 msgid "Activities"
 msgstr "Activités"
 
-#: src/prefs/panelItemsPage.js:295
+#: src/prefs/panelItemsPage.js:303
 msgid "GNOME workspace overview button"
 msgstr "Bouton de l’aperçu des espaces de travail GNOME"
 
-#: src/prefs/panelItemsPage.js:307 src/prefs/dockItemsPage.js:67
+#: src/prefs/panelItemsPage.js:315 src/prefs/dockItemsPage.js:67
 #: src/startMenu/startButtonController.js:814
 msgid "Applications"
 msgstr "Applications"
 
-#: src/prefs/panelItemsPage.js:308 src/prefs/panelItemsPage.js:378
+#: src/prefs/panelItemsPage.js:316 src/prefs/panelItemsPage.js:386
 msgid "Taskbar applications"
 msgstr "Applications de la barre des tâches"
 
-#: src/prefs/panelItemsPage.js:333
+#: src/prefs/panelItemsPage.js:341
 msgid "System Menu"
 msgstr "Menu système"
 
-#: src/prefs/panelItemsPage.js:334
+#: src/prefs/panelItemsPage.js:342
 msgid "Quick Settings, volume, network, and power"
 msgstr "Paramètres rapides, volume, réseau et d’alimentation"
 
-#: src/prefs/panelItemsPage.js:340
+#: src/prefs/panelItemsPage.js:348
 msgid "Clock"
 msgstr "Horloge"
 
-#: src/prefs/panelItemsPage.js:347
+#: src/prefs/panelItemsPage.js:355
 msgid "Show Desktop Button"
 msgstr "Bouton Afficher le bureau"
 
-#: src/prefs/panelItemsPage.js:348
+#: src/prefs/panelItemsPage.js:356
 msgid "Minimize or restore all windows"
 msgstr "Réduire ou restaurer toutes les fenêtres"
 
-#: src/prefs/panelItemsPage.js:366
+#: src/prefs/panelItemsPage.js:374
 msgid ""
 "Space between taskbar buttons. Auto uses Just Perfection’s value when it is "
 "configured, otherwise 3 px"
@@ -2356,7 +2367,7 @@ msgstr ""
 "Espace entre les boutons de la barre des tâches. Auto utilise la valeur de "
 "Just Perfection lorsqu’elle est configurée, sinon 3 px"
 
-#: src/prefs/panelItemsPage.js:367
+#: src/prefs/panelItemsPage.js:375
 msgid ""
 "Space between panel buttons. Auto uses Just Perfection’s value when it is "
 "configured, otherwise 3 px"
@@ -2364,53 +2375,53 @@ msgstr ""
 "Espace entre les boutons du panneau. Auto utilise la valeur de Just "
 "Perfection lorsqu’elle est configurée, sinon 3 px"
 
-#: src/prefs/panelItemsPage.js:370
+#: src/prefs/panelItemsPage.js:378
 msgid "Rounding of the clock, Quick Settings and other taskbar item highlights"
 msgstr ""
 "Arrondi des mises en évidence de l’horloge, des paramètres rapides et des "
 "autres éléments de la barre des tâches"
 
-#: src/prefs/panelItemsPage.js:371
+#: src/prefs/panelItemsPage.js:379
 msgid "Rounding of the clock, Quick Settings and other panel item highlights"
 msgstr ""
 "Arrondi des mises en évidence de l’horloge, des paramètres rapides et des "
 "autres éléments du panneau"
 
-#: src/prefs/panelItemsPage.js:373 src/prefs/panelItemsPage.js:376
+#: src/prefs/panelItemsPage.js:381 src/prefs/panelItemsPage.js:384
 msgid "Gather application tray icons behind a panel arrow"
 msgstr ""
 "Regrouper les icônes de zone de notification des applications derrière une "
 "flèche du panneau"
 
-#: src/prefs/panelItemsPage.js:378
+#: src/prefs/panelItemsPage.js:386
 msgid "Panel applications"
 msgstr "Applications du panneau"
 
-#: src/prefs/panelItemsPage.js:384 src/prefs/dockItemsPage.js:122
+#: src/prefs/panelItemsPage.js:392 src/prefs/dockItemsPage.js:122
 msgid "Top Items"
 msgstr "Éléments supérieurs"
 
-#: src/prefs/panelItemsPage.js:384 src/prefs/dockItemsPage.js:122
+#: src/prefs/panelItemsPage.js:392 src/prefs/dockItemsPage.js:122
 msgid "Middle Items"
 msgstr "Éléments centraux"
 
-#: src/prefs/panelItemsPage.js:384 src/prefs/dockItemsPage.js:122
+#: src/prefs/panelItemsPage.js:392 src/prefs/dockItemsPage.js:122
 msgid "Bottom Items"
 msgstr "Éléments inférieurs"
 
-#: src/prefs/panelItemsPage.js:387
+#: src/prefs/panelItemsPage.js:395
 msgid "Top Box"
 msgstr "Zone supérieure"
 
-#: src/prefs/panelItemsPage.js:387
+#: src/prefs/panelItemsPage.js:395
 msgid "Middle Box"
 msgstr "Zone centrale"
 
-#: src/prefs/panelItemsPage.js:387
+#: src/prefs/panelItemsPage.js:395
 msgid "Bottom Box"
 msgstr "Zone inférieure"
 
-#: src/prefs/panelItemsPage.js:617 src/prefs/panelItemOptionRows.js:156
+#: src/prefs/panelItemsPage.js:625 src/prefs/panelItemOptionRows.js:156
 msgid "Needs the top or bottom position"
 msgstr "Nécessite la position en haut ou en bas"
 
@@ -3347,11 +3358,15 @@ msgstr "Arrêter les fenêtres au panneau"
 
 #: src/prefs/taskbarBehaviorGroup.js:39
 msgid "Dragged windows stop at the taskbar’s edge instead of sliding behind it"
-msgstr "Les fenêtres déplacées s’arrêtent au bord de la barre des tâches au lieu de glisser derrière"
+msgstr ""
+"Les fenêtres déplacées s’arrêtent au bord de la barre des tâches au lieu de "
+"glisser derrière"
 
 #: src/prefs/taskbarBehaviorGroup.js:40
 msgid "Dragged windows stop at the panel’s edge instead of sliding behind it"
-msgstr "Les fenêtres déplacées s’arrêtent au bord du panneau au lieu de glisser derrière"
+msgstr ""
+"Les fenêtres déplacées s’arrêtent au bord du panneau au lieu de glisser "
+"derrière"
 
 #: src/prefs/taskbarBehaviorGroup.js:44
 msgid "Choose when the taskbar hides and how it is revealed"

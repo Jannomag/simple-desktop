@@ -52,6 +52,8 @@ const XP_PANEL_CLASS =
     'simple-taskbar-windows-xp-theme';
 const WINDOWS_10_PANEL_CLASS =
     'simple-taskbar-windows-10-theme';
+const SUBTLE_SCREEN_INDICATORS_CLASS =
+    'simple-taskbar-subtle-screen-indicators';
 
 export class PrimaryPanelThemeController {
     constructor(settings, oldPanelStyle, getPanelGeometry) {
@@ -115,6 +117,7 @@ export class PrimaryPanelThemeController {
                 this.queueBlurMyShellSync();
             },
             'changed::windows-10-theme-enabled', () => this.applyTheme(),
+            'changed::subtle-screen-indicators', () => this.applyTheme(),
             this
         );
         this._themeContext.connectObject(
@@ -162,6 +165,10 @@ export class PrimaryPanelThemeController {
             Main.panel.add_style_class_name(WINDOWS_10_PANEL_CLASS);
         else
             Main.panel.remove_style_class_name(WINDOWS_10_PANEL_CLASS);
+        if (this._settings.get_boolean('subtle-screen-indicators'))
+            Main.panel.add_style_class_name(SUBTLE_SCREEN_INDICATORS_CLASS);
+        else
+            Main.panel.remove_style_class_name(SUBTLE_SCREEN_INDICATORS_CLASS);
         this.syncBorder();
         this.applyTransparency();
     }
@@ -227,6 +234,7 @@ export class PrimaryPanelThemeController {
         Main.panel.remove_style_class_name(BLUR_TINTED_CLASS);
         Main.panel.remove_style_class_name(XP_PANEL_CLASS);
         Main.panel.remove_style_class_name(WINDOWS_10_PANEL_CLASS);
+        Main.panel.remove_style_class_name(SUBTLE_SCREEN_INDICATORS_CLASS);
         Main.panel.set_style(this._oldPanelStyle ?? '');
     }
 
