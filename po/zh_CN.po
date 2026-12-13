@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 21:08+0000\n"
+"POT-Creation-Date: 2026-12-14 00:43+0000\n"
 "PO-Revision-Date: 2026-08-08 22:01+0800\n"
 "Last-Translator: adogecheems <adogecheems@outlook.com>\n"
 "Language-Team: Chinese (simplified) <master@mmoe.work>\n"
@@ -739,7 +739,7 @@ msgstr "匹配图标"
 
 #: src/prefs/applicationIconsGroup.js:267 src/prefs/iconStatusRows.js:44
 #: src/prefs/iconStatusRows.js:53 src/prefs/preferencesWidgets.js:128
-#: src/prefs/appGridGroup.js:66
+#: src/prefs/appGridGroup.js:85
 msgid "Custom"
 msgstr "自定义"
 
@@ -996,7 +996,7 @@ msgstr "自定义颜色"
 msgid "Scale the thickness with the icon size or choose it yourself"
 msgstr "按图标大小缩放厚度或自行选择"
 
-#: src/prefs/iconStatusRows.js:53 src/prefs/appGridGroup.js:65
+#: src/prefs/iconStatusRows.js:53 src/prefs/appGridGroup.js:84
 msgid "Automatic"
 msgstr "自动"
 
@@ -1649,46 +1649,46 @@ msgstr "文本编辑器"
 msgid "Preview of the bottom hot edge"
 msgstr "底部热区预览"
 
-#: src/prefs/bottomHotEdgeGroup.js:95
+#: src/prefs/bottomHotEdgeGroup.js:96
 msgid "Hot Edge"
 msgstr "热边缘"
 
-#: src/prefs/bottomHotEdgeGroup.js:96
+#: src/prefs/bottomHotEdgeGroup.js:97
 msgid "These options apply to the mode that is currently active"
 msgstr "这些选项适用于当前激活的模式"
 
-#: src/prefs/bottomHotEdgeGroup.js:99
+#: src/prefs/bottomHotEdgeGroup.js:100
 msgid "Push Bottom Edge for Overview"
 msgstr "推动底部边缘打开概览"
 
-#: src/prefs/bottomHotEdgeGroup.js:100
+#: src/prefs/bottomHotEdgeGroup.js:101
 msgid ""
 "Push the pointer against the bottom screen edge to toggle the Overview. "
 "Turns off pressure reveal."
 msgstr "将指针推向屏幕底部边缘以切换概览。会关闭压力显示。"
 
-#: src/prefs/bottomHotEdgeGroup.js:107 src/prefs/windowDodgeGroup.js:138
+#: src/prefs/bottomHotEdgeGroup.js:108 src/prefs/windowDodgeGroup.js:138
 msgid "Activation Pressure"
 msgstr "激活压力"
 
-#: src/prefs/bottomHotEdgeGroup.js:112
+#: src/prefs/bottomHotEdgeGroup.js:113
 msgid ""
 "Pixels the pointer must travel past the bottom edge before the Overview opens"
 msgstr "打开概览前指针必须越过底部边缘的像素数"
 
-#: src/prefs/bottomHotEdgeGroup.js:116
+#: src/prefs/bottomHotEdgeGroup.js:117
 msgid "Ripple Animation"
 msgstr "波纹动画"
 
-#: src/prefs/bottomHotEdgeGroup.js:117
+#: src/prefs/bottomHotEdgeGroup.js:118
 msgid "Show a ripple when the bottom hot edge activates"
 msgstr "底部热区激活时展示波纹动画"
 
-#: src/prefs/bottomHotEdgeGroup.js:122
+#: src/prefs/bottomHotEdgeGroup.js:123
 msgid "Open App Grid"
 msgstr "打开应用程序网格"
 
-#: src/prefs/bottomHotEdgeGroup.js:123
+#: src/prefs/bottomHotEdgeGroup.js:124
 msgid "Open the app grid instead of the window overview"
 msgstr "打开应用程序网格而非窗口概览"
 
@@ -3486,43 +3486,65 @@ msgstr "配置文件和重置"
 msgid "Export, import, or reset all settings"
 msgstr "导出、导入或重置所有设置"
 
-#: src/prefs/appGridGroup.js:45
+#: src/prefs/appGridGroup.js:63
 msgid "Preview of the app grid"
 msgstr "应用程序网格预览"
 
-#: src/prefs/appGridGroup.js:60
+#: src/prefs/appGridGroup.js:79
 msgid "Grid"
 msgstr "网格"
 
-#: src/prefs/appGridGroup.js:63
+#: src/prefs/appGridGroup.js:82
 msgid "Layout"
 msgstr "布局"
 
-#: src/prefs/appGridGroup.js:69
+#: src/prefs/appGridGroup.js:88
 msgid "Columns and rows of the GNOME app grid in every mode"
 msgstr "所有模式下 GNOME 应用程序网格的列数和行数"
 
-#: src/prefs/appGridGroup.js:73
+#: src/prefs/appGridGroup.js:92
 msgid "Columns"
 msgstr "列"
 
-#: src/prefs/appGridGroup.js:77
+#: src/prefs/appGridGroup.js:96
 msgid "Applications across each page"
 msgstr "每页横向排列的应用程序数"
 
-#: src/prefs/appGridGroup.js:81
+#: src/prefs/appGridGroup.js:100
 msgid "Rows"
 msgstr "行"
 
-#: src/prefs/appGridGroup.js:85
+#: src/prefs/appGridGroup.js:104
 msgid "Applications down each page"
 msgstr "每页纵向排列的应用程序数"
 
-#: src/prefs/appGridGroup.js:91
+#: src/prefs/appGridGroup.js:108
+msgid "Sort Alphabetically"
+msgstr "按字母排序"
+
+#: src/prefs/appGridGroup.js:110
+msgid ""
+"Keep apps in alphabetical order; your own arrangement returns when this is "
+"turned off"
+msgstr "保持应用程序按字母顺序排列；关闭后恢复您自己的排列"
+
+#: src/prefs/appGridGroup.js:114
+msgid "Folders"
+msgstr "文件夹"
+
+#: src/prefs/appGridGroup.js:116
+msgid ""
+"Group apps into folders; when off, apps from folders show as normal icons "
+"and the folders are kept"
+msgstr ""
+"将应用程序分组到文件夹中；关闭时，文件夹中的应用程序显示为普通图标，文件夹本"
+"身会保留"
+
+#: src/prefs/appGridGroup.js:122
 msgid "Managed by V-Shell"
 msgstr "由 V-Shell 管理"
 
-#: src/prefs/appGridGroup.js:93
+#: src/prefs/appGridGroup.js:124
 msgid "Turn V-Shell off to use these settings"
 msgstr "关闭 V-Shell 以使用这些设置"
 
@@ -4204,6 +4226,9 @@ msgstr "需要 Spotlight"
 msgid "Start Menu Settings"
 msgstr "开始菜单设置"
 
+#~ msgid "Choose your desktop layout"
+#~ msgstr "选择桌面布局"
+
 #~ msgid "Unavailable while auto-hide or dodge windows is enabled"
 #~ msgstr "启用自动隐藏或避让窗口时不可用"
 
@@ -4737,9 +4762,6 @@ msgstr "开始菜单设置"
 
 #~ msgid "Move items only within their current Dock position."
 #~ msgstr "项目只能在当前 Dock 位置内移动。"
-
-#~ msgid "Choose your desktop layout"
-#~ msgstr "选择桌面布局"
 
 #~ msgid "Taskbar Mode Options"
 #~ msgstr "任务栏模式选项"

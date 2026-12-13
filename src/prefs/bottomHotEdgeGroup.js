@@ -66,6 +66,7 @@ function addBottomHotEdgePreview(page, settings, connectSettings) {
             'app-grid-layout',
             'app-grid-columns',
             'app-grid-rows',
+            'app-grid-folders-enabled',
         ],
         bottomMargin: ARROW_SPACE,
         draw: (cr, screen, _width, _height, _pointer, icons) => {

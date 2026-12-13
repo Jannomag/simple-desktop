@@ -1177,6 +1177,15 @@
       <default>4</default>
       <summary>Rows in the GNOME app grid</summary>
     </key>
+    <key name="app-grid-sort-alphabetically" type="b">
+      <default>false</default>
+      <summary>Keep the GNOME app grid sorted alphabetically</summary>
+    </key>
+    <key name="app-grid-folders-enabled" type="b">
+      <default>true</default>
+      <summary>Show app folders in the GNOME app grid</summary>
+      <description>When disabled, apps from folders appear as normal icons; the folders themselves are kept</description>
+    </key>
     <key name="start-menu-show-locations" type="b">
       <default>false</default>
       <summary>Show folder shortcuts in the Start Menu</summary>

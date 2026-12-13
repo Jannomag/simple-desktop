@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 21:08+0000\n"
+"POT-Creation-Date: 2026-12-14 00:43+0000\n"
 "PO-Revision-Date: 2026-10-17 00:00+0200\n"
 "Last-Translator: granmajestuoso86 "
 "<granmajestuoso86@users.noreply.github.com>\n"
@@ -763,7 +763,7 @@ msgstr "Igual que el icono"
 
 #: src/prefs/applicationIconsGroup.js:267 src/prefs/iconStatusRows.js:44
 #: src/prefs/iconStatusRows.js:53 src/prefs/preferencesWidgets.js:128
-#: src/prefs/appGridGroup.js:66
+#: src/prefs/appGridGroup.js:85
 msgid "Custom"
 msgstr "Personalizado"
 
@@ -1045,7 +1045,7 @@ msgstr "Color personalizado"
 msgid "Scale the thickness with the icon size or choose it yourself"
 msgstr "Escalar el grosor con el tamaño de los iconos o elegirlo tú mismo"
 
-#: src/prefs/iconStatusRows.js:53 src/prefs/appGridGroup.js:65
+#: src/prefs/iconStatusRows.js:53 src/prefs/appGridGroup.js:84
 msgid "Automatic"
 msgstr "Automático"
 
@@ -1733,19 +1733,19 @@ msgstr "Editor de texto"
 msgid "Preview of the bottom hot edge"
 msgstr "Vista previa del borde activo inferior"
 
-#: src/prefs/bottomHotEdgeGroup.js:95
+#: src/prefs/bottomHotEdgeGroup.js:96
 msgid "Hot Edge"
 msgstr "Borde activo"
 
-#: src/prefs/bottomHotEdgeGroup.js:96
+#: src/prefs/bottomHotEdgeGroup.js:97
 msgid "These options apply to the mode that is currently active"
 msgstr "Estas opciones se aplican al modo activo actualmente"
 
-#: src/prefs/bottomHotEdgeGroup.js:99
+#: src/prefs/bottomHotEdgeGroup.js:100
 msgid "Push Bottom Edge for Overview"
 msgstr "Empujar el borde inferior para la vista general"
 
-#: src/prefs/bottomHotEdgeGroup.js:100
+#: src/prefs/bottomHotEdgeGroup.js:101
 msgid ""
 "Push the pointer against the bottom screen edge to toggle the Overview. "
 "Turns off pressure reveal."
@@ -1753,30 +1753,30 @@ msgstr ""
 "Empuja el puntero contra el borde inferior de la pantalla para alternar la "
 "vista general. Desactiva la aparición por presión."
 
-#: src/prefs/bottomHotEdgeGroup.js:107 src/prefs/windowDodgeGroup.js:138
+#: src/prefs/bottomHotEdgeGroup.js:108 src/prefs/windowDodgeGroup.js:138
 msgid "Activation Pressure"
 msgstr "Presión de activación"
 
-#: src/prefs/bottomHotEdgeGroup.js:112
+#: src/prefs/bottomHotEdgeGroup.js:113
 msgid ""
 "Pixels the pointer must travel past the bottom edge before the Overview opens"
 msgstr ""
 "Píxeles que el puntero debe avanzar más allá del borde inferior antes de que "
 "se abra la vista general"
 
-#: src/prefs/bottomHotEdgeGroup.js:116
+#: src/prefs/bottomHotEdgeGroup.js:117
 msgid "Ripple Animation"
 msgstr "Animación de onda"
 
-#: src/prefs/bottomHotEdgeGroup.js:117
+#: src/prefs/bottomHotEdgeGroup.js:118
 msgid "Show a ripple when the bottom hot edge activates"
 msgstr "Mostrar una onda cuando se active el borde activo inferior"
 
-#: src/prefs/bottomHotEdgeGroup.js:122
+#: src/prefs/bottomHotEdgeGroup.js:123
 msgid "Open App Grid"
 msgstr "Abrir la cuadrícula de aplicaciones"
 
-#: src/prefs/bottomHotEdgeGroup.js:123
+#: src/prefs/bottomHotEdgeGroup.js:124
 msgid "Open the app grid instead of the window overview"
 msgstr ""
 "Abrir la cuadrícula de aplicaciones en lugar de la vista general de ventanas"
@@ -2222,7 +2222,9 @@ msgstr "Indicadores discretos de compartición de pantalla"
 msgid ""
 "Show the screen sharing and recording indicators as coloured icons instead "
 "of a filled button"
-msgstr "Mostrar los indicadores de compartición y grabación de pantalla como iconos de color en lugar de un botón relleno"
+msgstr ""
+"Mostrar los indicadores de compartición y grabación de pantalla como iconos "
+"de color en lugar de un botón relleno"
 
 #: src/prefs/panelItemsPage.js:158
 msgid "Tray Icon Arrow"
@@ -3704,44 +3706,68 @@ msgstr "Perfiles y restablecer"
 msgid "Export, import, or reset all settings"
 msgstr "Exporta, importa o restablece todos los ajustes"
 
-#: src/prefs/appGridGroup.js:45
+#: src/prefs/appGridGroup.js:63
 msgid "Preview of the app grid"
 msgstr "Vista previa de la cuadrícula de aplicaciones"
 
-#: src/prefs/appGridGroup.js:60
+#: src/prefs/appGridGroup.js:79
 msgid "Grid"
 msgstr "Cuadrícula"
 
-#: src/prefs/appGridGroup.js:63
+#: src/prefs/appGridGroup.js:82
 msgid "Layout"
 msgstr "Disposición"
 
-#: src/prefs/appGridGroup.js:69
+#: src/prefs/appGridGroup.js:88
 msgid "Columns and rows of the GNOME app grid in every mode"
 msgstr ""
 "Columnas y filas de la cuadrícula de aplicaciones de GNOME en todos los modos"
 
-#: src/prefs/appGridGroup.js:73
+#: src/prefs/appGridGroup.js:92
 msgid "Columns"
 msgstr "Columnas"
 
-#: src/prefs/appGridGroup.js:77
+#: src/prefs/appGridGroup.js:96
 msgid "Applications across each page"
 msgstr "Aplicaciones a lo ancho de cada página"
 
-#: src/prefs/appGridGroup.js:81
+#: src/prefs/appGridGroup.js:100
 msgid "Rows"
 msgstr "Filas"
 
-#: src/prefs/appGridGroup.js:85
+#: src/prefs/appGridGroup.js:104
 msgid "Applications down each page"
 msgstr "Aplicaciones a lo alto de cada página"
 
-#: src/prefs/appGridGroup.js:91
+#: src/prefs/appGridGroup.js:108
+msgid "Sort Alphabetically"
+msgstr "Ordenar alfabéticamente"
+
+#: src/prefs/appGridGroup.js:110
+msgid ""
+"Keep apps in alphabetical order; your own arrangement returns when this is "
+"turned off"
+msgstr ""
+"Mantener las aplicaciones en orden alfabético; tu propia disposición vuelve "
+"al desactivarlo"
+
+#: src/prefs/appGridGroup.js:114
+msgid "Folders"
+msgstr "Carpetas"
+
+#: src/prefs/appGridGroup.js:116
+msgid ""
+"Group apps into folders; when off, apps from folders show as normal icons "
+"and the folders are kept"
+msgstr ""
+"Agrupar las aplicaciones en carpetas; al desactivarlo, las aplicaciones de "
+"las carpetas se muestran como iconos normales y las carpetas se conservan"
+
+#: src/prefs/appGridGroup.js:122
 msgid "Managed by V-Shell"
 msgstr "Gestionado por V-Shell"
 
-#: src/prefs/appGridGroup.js:93
+#: src/prefs/appGridGroup.js:124
 msgid "Turn V-Shell off to use these settings"
 msgstr "Desactiva V-Shell para usar estos ajustes"
 
@@ -4446,6 +4472,9 @@ msgstr "Requiere Spotlight"
 msgid "Start Menu Settings"
 msgstr "Ajustes del menú Inicio"
 
+#~ msgid "Choose your desktop layout"
+#~ msgstr "Elige el diseño de tu escritorio"
+
 #~ msgid "Unavailable while auto-hide or dodge windows is enabled"
 #~ msgstr ""
 #~ "No disponible mientras la ocultación automática o la evasión de ventanas "
@@ -5041,9 +5070,6 @@ msgstr "Ajustes del menú Inicio"
 
 #~ msgid "Move items only within their current Dock position."
 #~ msgstr "Mover los elementos solo dentro de su posición actual en el Dock."
-
-#~ msgid "Choose your desktop layout"
-#~ msgstr "Elige el diseño de tu escritorio"
 
 #~ msgid "Taskbar Mode Options"
 #~ msgstr "Opciones del modo barra de tareas"

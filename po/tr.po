@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 21:08+0000\n"
+"POT-Creation-Date: 2026-12-14 00:43+0000\n"
 "PO-Revision-Date: 2026-11-01 12:00+0300\n"
 "Last-Translator: resittv55 <250952342+resittv55@users.noreply.github.com>\n"
 "Language-Team: Turkish\n"
@@ -751,7 +751,7 @@ msgstr "Simgeyle Eşleş"
 
 #: src/prefs/applicationIconsGroup.js:267 src/prefs/iconStatusRows.js:44
 #: src/prefs/iconStatusRows.js:53 src/prefs/preferencesWidgets.js:128
-#: src/prefs/appGridGroup.js:66
+#: src/prefs/appGridGroup.js:85
 msgid "Custom"
 msgstr "Özel"
 
@@ -1021,7 +1021,7 @@ msgstr "Özel Renk"
 msgid "Scale the thickness with the icon size or choose it yourself"
 msgstr "Kalınlığı simge boyutuyla ölçekle veya kendiniz seçin"
 
-#: src/prefs/iconStatusRows.js:53 src/prefs/appGridGroup.js:65
+#: src/prefs/iconStatusRows.js:53 src/prefs/appGridGroup.js:84
 msgid "Automatic"
 msgstr "Otomatik"
 
@@ -1690,19 +1690,19 @@ msgstr "Metin Düzenleyici"
 msgid "Preview of the bottom hot edge"
 msgstr "Alt sıcak kenarın önizlemesi"
 
-#: src/prefs/bottomHotEdgeGroup.js:95
+#: src/prefs/bottomHotEdgeGroup.js:96
 msgid "Hot Edge"
 msgstr "Etkin Kenar"
 
-#: src/prefs/bottomHotEdgeGroup.js:96
+#: src/prefs/bottomHotEdgeGroup.js:97
 msgid "These options apply to the mode that is currently active"
 msgstr "Bu seçenekler şu anda etkin olan mod için geçerlidir"
 
-#: src/prefs/bottomHotEdgeGroup.js:99
+#: src/prefs/bottomHotEdgeGroup.js:100
 msgid "Push Bottom Edge for Overview"
 msgstr "Genel Bakış için Alt Kenara Bastır"
 
-#: src/prefs/bottomHotEdgeGroup.js:100
+#: src/prefs/bottomHotEdgeGroup.js:101
 msgid ""
 "Push the pointer against the bottom screen edge to toggle the Overview. "
 "Turns off pressure reveal."
@@ -1710,30 +1710,30 @@ msgstr ""
 "Genel Bakış'ı açıp kapatmak için işaretçiyi ekranın alt kenarına bastırın. "
 "Basınçla göstermeyi kapatır."
 
-#: src/prefs/bottomHotEdgeGroup.js:107 src/prefs/windowDodgeGroup.js:138
+#: src/prefs/bottomHotEdgeGroup.js:108 src/prefs/windowDodgeGroup.js:138
 msgid "Activation Pressure"
 msgstr "Etkinleştirme Basıncı"
 
-#: src/prefs/bottomHotEdgeGroup.js:112
+#: src/prefs/bottomHotEdgeGroup.js:113
 msgid ""
 "Pixels the pointer must travel past the bottom edge before the Overview opens"
 msgstr ""
 "Genel Bakış açılmadan önce işaretçinin alt kenarın ötesine gitmesi gereken "
 "piksel"
 
-#: src/prefs/bottomHotEdgeGroup.js:116
+#: src/prefs/bottomHotEdgeGroup.js:117
 msgid "Ripple Animation"
 msgstr "Dalga Animasyonu"
 
-#: src/prefs/bottomHotEdgeGroup.js:117
+#: src/prefs/bottomHotEdgeGroup.js:118
 msgid "Show a ripple when the bottom hot edge activates"
 msgstr "Alt sıcak kenar etkinleştiğinde bir dalgalanma göster"
 
-#: src/prefs/bottomHotEdgeGroup.js:122
+#: src/prefs/bottomHotEdgeGroup.js:123
 msgid "Open App Grid"
 msgstr "Uygulama Izgarasını Aç"
 
-#: src/prefs/bottomHotEdgeGroup.js:123
+#: src/prefs/bottomHotEdgeGroup.js:124
 msgid "Open the app grid instead of the window overview"
 msgstr "Pencere genel görünümü yerine uygulama ızgarasını aç"
 
@@ -2170,7 +2170,9 @@ msgstr "Sade Ekran Paylaşımı Göstergeleri"
 msgid ""
 "Show the screen sharing and recording indicators as coloured icons instead "
 "of a filled button"
-msgstr "Ekran paylaşımı ve kayıt göstergelerini dolgulu bir düğme yerine renkli simgeler olarak göster"
+msgstr ""
+"Ekran paylaşımı ve kayıt göstergelerini dolgulu bir düğme yerine renkli "
+"simgeler olarak göster"
 
 #: src/prefs/panelItemsPage.js:158
 msgid "Tray Icon Arrow"
@@ -3615,43 +3617,66 @@ msgstr "Profiller ve Sıfırlama"
 msgid "Export, import, or reset all settings"
 msgstr "Tüm ayarları dışa aktar, içe aktar veya sıfırla"
 
-#: src/prefs/appGridGroup.js:45
+#: src/prefs/appGridGroup.js:63
 msgid "Preview of the app grid"
 msgstr "Uygulama ızgarasının önizlemesi"
 
-#: src/prefs/appGridGroup.js:60
+#: src/prefs/appGridGroup.js:79
 msgid "Grid"
 msgstr "Izgara"
 
-#: src/prefs/appGridGroup.js:63
+#: src/prefs/appGridGroup.js:82
 msgid "Layout"
 msgstr "Düzen"
 
-#: src/prefs/appGridGroup.js:69
+#: src/prefs/appGridGroup.js:88
 msgid "Columns and rows of the GNOME app grid in every mode"
 msgstr "Her modda GNOME uygulama ızgarasının sütunları ve satırları"
 
-#: src/prefs/appGridGroup.js:73
+#: src/prefs/appGridGroup.js:92
 msgid "Columns"
 msgstr "Sütunlar"
 
-#: src/prefs/appGridGroup.js:77
+#: src/prefs/appGridGroup.js:96
 msgid "Applications across each page"
 msgstr "Her sayfada yatay uygulama"
 
-#: src/prefs/appGridGroup.js:81
+#: src/prefs/appGridGroup.js:100
 msgid "Rows"
 msgstr "Satırlar"
 
-#: src/prefs/appGridGroup.js:85
+#: src/prefs/appGridGroup.js:104
 msgid "Applications down each page"
 msgstr "Her sayfada dikey uygulama"
 
-#: src/prefs/appGridGroup.js:91
+#: src/prefs/appGridGroup.js:108
+msgid "Sort Alphabetically"
+msgstr "Alfabetik Sırala"
+
+#: src/prefs/appGridGroup.js:110
+msgid ""
+"Keep apps in alphabetical order; your own arrangement returns when this is "
+"turned off"
+msgstr ""
+"Uygulamaları alfabetik sırada tut; kapatıldığında kendi düzeniniz geri gelir"
+
+#: src/prefs/appGridGroup.js:114
+msgid "Folders"
+msgstr "Klasörler"
+
+#: src/prefs/appGridGroup.js:116
+msgid ""
+"Group apps into folders; when off, apps from folders show as normal icons "
+"and the folders are kept"
+msgstr ""
+"Uygulamaları klasörlerde grupla; kapalıyken klasörlerdeki uygulamalar normal "
+"simgeler olarak görünür ve klasörler korunur"
+
+#: src/prefs/appGridGroup.js:122
 msgid "Managed by V-Shell"
 msgstr "V-Shell tarafından yönetiliyor"
 
-#: src/prefs/appGridGroup.js:93
+#: src/prefs/appGridGroup.js:124
 msgid "Turn V-Shell off to use these settings"
 msgstr "Bu ayarları kullanmak için V-Shell'i kapatın"
 
@@ -4351,6 +4376,9 @@ msgstr "Spotlight gerekir"
 msgid "Start Menu Settings"
 msgstr "Başlat Menüsü Ayarları"
 
+#~ msgid "Choose your desktop layout"
+#~ msgstr "Masaüstü düzeninizi seç"
+
 #~ msgid "Unavailable while auto-hide or dodge windows is enabled"
 #~ msgstr "Otomatik gizleme veya pencerelerden kaçınma etkinken kullanılamaz"
 
@@ -4919,9 +4947,6 @@ msgstr "Başlat Menüsü Ayarları"
 
 #~ msgid "Move items only within their current Dock position."
 #~ msgstr "Öğeleri yalnızca geçerli Dock konumları içinde taşı."
-
-#~ msgid "Choose your desktop layout"
-#~ msgstr "Masaüstü düzeninizi seç"
 
 #~ msgid "Taskbar Mode Options"
 #~ msgstr "Görev Çubuğu Modu Seçenekleri"

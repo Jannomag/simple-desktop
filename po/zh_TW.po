@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 21:08+0000\n"
+"POT-Creation-Date: 2026-12-14 00:43+0000\n"
 "PO-Revision-Date: 2026-12-08 22:00+0000\n"
 "Last-Translator: sultech\n"
 "Language-Team: Chinese (Traditional)\n"
@@ -739,7 +739,7 @@ msgstr "匹配圖示"
 
 #: src/prefs/applicationIconsGroup.js:267 src/prefs/iconStatusRows.js:44
 #: src/prefs/iconStatusRows.js:53 src/prefs/preferencesWidgets.js:128
-#: src/prefs/appGridGroup.js:66
+#: src/prefs/appGridGroup.js:85
 msgid "Custom"
 msgstr "自訂"
 
@@ -996,7 +996,7 @@ msgstr "自訂顏色"
 msgid "Scale the thickness with the icon size or choose it yourself"
 msgstr "按圖示大小縮放厚度或自行選擇"
 
-#: src/prefs/iconStatusRows.js:53 src/prefs/appGridGroup.js:65
+#: src/prefs/iconStatusRows.js:53 src/prefs/appGridGroup.js:84
 msgid "Automatic"
 msgstr "自動"
 
@@ -1649,46 +1649,46 @@ msgstr "文字編輯器"
 msgid "Preview of the bottom hot edge"
 msgstr "底部熱區預覽"
 
-#: src/prefs/bottomHotEdgeGroup.js:95
+#: src/prefs/bottomHotEdgeGroup.js:96
 msgid "Hot Edge"
 msgstr "熱邊緣"
 
-#: src/prefs/bottomHotEdgeGroup.js:96
+#: src/prefs/bottomHotEdgeGroup.js:97
 msgid "These options apply to the mode that is currently active"
 msgstr "這些選項適用於當前啟用的模式"
 
-#: src/prefs/bottomHotEdgeGroup.js:99
+#: src/prefs/bottomHotEdgeGroup.js:100
 msgid "Push Bottom Edge for Overview"
 msgstr "推動底部邊緣開啟概覽"
 
-#: src/prefs/bottomHotEdgeGroup.js:100
+#: src/prefs/bottomHotEdgeGroup.js:101
 msgid ""
 "Push the pointer against the bottom screen edge to toggle the Overview. "
 "Turns off pressure reveal."
 msgstr "將指標推向螢幕底部邊緣以切換概覽。會關閉壓力顯示。"
 
-#: src/prefs/bottomHotEdgeGroup.js:107 src/prefs/windowDodgeGroup.js:138
+#: src/prefs/bottomHotEdgeGroup.js:108 src/prefs/windowDodgeGroup.js:138
 msgid "Activation Pressure"
 msgstr "啟用壓力"
 
-#: src/prefs/bottomHotEdgeGroup.js:112
+#: src/prefs/bottomHotEdgeGroup.js:113
 msgid ""
 "Pixels the pointer must travel past the bottom edge before the Overview opens"
 msgstr "開啟概覽前指標必須越過底部邊緣的像素數"
 
-#: src/prefs/bottomHotEdgeGroup.js:116
+#: src/prefs/bottomHotEdgeGroup.js:117
 msgid "Ripple Animation"
 msgstr "波紋動畫"
 
-#: src/prefs/bottomHotEdgeGroup.js:117
+#: src/prefs/bottomHotEdgeGroup.js:118
 msgid "Show a ripple when the bottom hot edge activates"
 msgstr "底部熱區啟用時展示波紋動畫"
 
-#: src/prefs/bottomHotEdgeGroup.js:122
+#: src/prefs/bottomHotEdgeGroup.js:123
 msgid "Open App Grid"
 msgstr "開啟應用程式網格"
 
-#: src/prefs/bottomHotEdgeGroup.js:123
+#: src/prefs/bottomHotEdgeGroup.js:124
 msgid "Open the app grid instead of the window overview"
 msgstr "開啟應用程式網格而非視窗概覽"
 
@@ -3486,43 +3486,65 @@ msgstr "設定檔和重設"
 msgid "Export, import, or reset all settings"
 msgstr "匯出、匯入或重設所有設定"
 
-#: src/prefs/appGridGroup.js:45
+#: src/prefs/appGridGroup.js:63
 msgid "Preview of the app grid"
 msgstr "應用程式網格預覽"
 
-#: src/prefs/appGridGroup.js:60
+#: src/prefs/appGridGroup.js:79
 msgid "Grid"
 msgstr "網格"
 
-#: src/prefs/appGridGroup.js:63
+#: src/prefs/appGridGroup.js:82
 msgid "Layout"
 msgstr "佈局"
 
-#: src/prefs/appGridGroup.js:69
+#: src/prefs/appGridGroup.js:88
 msgid "Columns and rows of the GNOME app grid in every mode"
 msgstr "所有模式下 GNOME 應用程式網格的列數和行數"
 
-#: src/prefs/appGridGroup.js:73
+#: src/prefs/appGridGroup.js:92
 msgid "Columns"
 msgstr "列"
 
-#: src/prefs/appGridGroup.js:77
+#: src/prefs/appGridGroup.js:96
 msgid "Applications across each page"
 msgstr "每頁橫向排列的應用程式數"
 
-#: src/prefs/appGridGroup.js:81
+#: src/prefs/appGridGroup.js:100
 msgid "Rows"
 msgstr "行"
 
-#: src/prefs/appGridGroup.js:85
+#: src/prefs/appGridGroup.js:104
 msgid "Applications down each page"
 msgstr "每頁縱向排列的應用程式數"
 
-#: src/prefs/appGridGroup.js:91
+#: src/prefs/appGridGroup.js:108
+msgid "Sort Alphabetically"
+msgstr "依字母排序"
+
+#: src/prefs/appGridGroup.js:110
+msgid ""
+"Keep apps in alphabetical order; your own arrangement returns when this is "
+"turned off"
+msgstr "讓應用程式保持字母順序；關閉後會恢復您自己的排列"
+
+#: src/prefs/appGridGroup.js:114
+msgid "Folders"
+msgstr "資料夾"
+
+#: src/prefs/appGridGroup.js:116
+msgid ""
+"Group apps into folders; when off, apps from folders show as normal icons "
+"and the folders are kept"
+msgstr ""
+"將應用程式分組到資料夾；關閉時，資料夾中的應用程式會顯示為一般圖示，資料夾本"
+"身會保留"
+
+#: src/prefs/appGridGroup.js:122
 msgid "Managed by V-Shell"
 msgstr "由 V-Shell 管理"
 
-#: src/prefs/appGridGroup.js:93
+#: src/prefs/appGridGroup.js:124
 msgid "Turn V-Shell off to use these settings"
 msgstr "關閉 V-Shell 以使用這些設定"
 
@@ -4203,3 +4225,6 @@ msgstr "需要 Spotlight"
 #: src/startMenu/startButtonMenuController.js:262
 msgid "Start Menu Settings"
 msgstr "開始選單設定"
+
+#~ msgid "Choose your desktop layout"
+#~ msgstr "選擇您的桌面佈局"

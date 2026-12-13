@@ -8,15 +8,28 @@ import {gettext as _} from 'resource:///org/gnome/Shell/Extensions/js/extensions
 import {fillRoundedRectangle, setColor} from './choiceCards.js';
 import {PREVIEW_SEARCH_BAR, addFeaturePreview} from './featurePreview.js';
 import {addCardGroup, addIcon} from './panelShapeRows.js';
-import {addSpinRow, addToggleChoiceRow} from './preferencesWidgets.js';
+import {addSpinRow, addToggleChoiceRow, createSwitchRow} from './preferencesWidgets.js';
 import {extensionEnabled} from '../shared/settingsUtils.js';
 import {addPageBanner, setUnavailableReason} from './availabilityNotices.js';
 
 const V_SHELL_UUID = 'vertical-workspaces@G-dH.github.com';
 const AUTOMATIC_GRID = {columns: 8, rows: 3};
 const PAGE_DOT = [0.45, 0.45, 0.47];
+const FOLDER_TILE = [1, 1, 1];
+const FOLDER_CELLS = [3, 10];
+const FOLDER_SAMPLE_OFFSET = 20;
 
-export function drawAppGrid(cr, {x, y, width, height}, {columns, rows}, icons) {
+function drawFolder(cr, cell, x, y, size, icons) {
+    fillRoundedRectangle(cr, x, y, size, size, size * 0.22, FOLDER_TILE, 0.14);
+    const gap = size * 0.08;
+    const mini = (size - gap * 3) / 2;
+    for (let index = 0; index < 4; index++) {
+        icons(cr, FOLDER_SAMPLE_OFFSET + cell * 4 + index, x + gap + (index % 2) * (mini + gap),
+            y + gap + Math.floor(index / 2) * (mini + gap), mini);
+    }
+}
+
+export function drawAppGrid(cr, {x, y, width, height}, {columns, rows, folders}, icons) {
     const scale = height / 200;
     const centerX = x + width / 2;
     const searchWidth = Math.min(width * 0.36, 220 * scale);
@@ -29,8 +42,13 @@ export function drawAppGrid(cr, {x, y, width, height}, {columns, rows}, icons) {
     const gridTop = top + (bottom - top - cell * rows) / 2;
     for (let row = 0; row < rows; row++) {
         for (let column = 0; column < columns; column++) {
-            icons(cr, row * columns + column, left + column * cell + (cell - icon) / 2,
-                gridTop + row * cell + (cell - icon) / 2, icon);
+            const index = row * columns + column;
+            const iconX = left + column * cell + (cell - icon) / 2;
+            const iconY = gridTop + row * cell + (cell - icon) / 2;
+            if (folders && FOLDER_CELLS.includes(index))
+                drawFolder(cr, index, iconX, iconY, icon, icons);
+            else
+                icons(cr, index, iconX, iconY, icon);
         }
     }
     for (let dot = 0; dot < 3; dot++) {
@@ -43,15 +61,16 @@ export function drawAppGrid(cr, {x, y, width, height}, {columns, rows}, icons) {
 function addAppGridPreview(page, settings, connectSettings) {
     return addFeaturePreview(page, settings, connectSettings, {
         label: _('Preview of the app grid'),
-        keys: ['app-grid-layout', 'app-grid-columns', 'app-grid-rows'],
+        keys: ['app-grid-layout', 'app-grid-columns', 'app-grid-rows', 'app-grid-folders-enabled'],
         draw: (cr, _screen, width, height, _pointer, icons) => drawAppGrid(cr, {x: 0, y: 0, width, height}, appGridSize(settings), icons),
     });
 }
 
 export function appGridSize(settings) {
-    return settings.get_string('app-grid-layout') === 'custom'
+    const size = settings.get_string('app-grid-layout') === 'custom'
         ? {columns: settings.get_int('app-grid-columns'), rows: settings.get_int('app-grid-rows')}
         : AUTOMATIC_GRID;
+    return {...size, folders: settings.get_boolean('app-grid-folders-enabled')};
 }
 
 export function addAppGridGroup(page, settings, connectSettings) {
@@ -84,6 +103,18 @@ export function addAppGridGroup(page, settings, connectSettings) {
     }, connectSettings);
     rowsRow.tooltip_text = _('Applications down each page');
     addIcon(rowsRow, 'view-continuous-symbolic');
+    const sortRow = createSwitchRow(settings, {
+        key: 'app-grid-sort-alphabetically',
+        title: _('Sort Alphabetically'),
+    }, connectSettings);
+    sortRow.tooltip_text = _('Keep apps in alphabetical order; your own arrangement returns when this is turned off');
+    card.add(addIcon(sortRow, 'view-sort-ascending-symbolic'));
+    const foldersRow = createSwitchRow(settings, {
+        key: 'app-grid-folders-enabled',
+        title: _('Folders'),
+    }, connectSettings);
+    foldersRow.tooltip_text = _('Group apps into folders; when off, apps from folders show as normal icons and the folders are kept');
+    card.add(addIcon(foldersRow, 'folder-symbolic'));
     const shellSettings = new Gio.Settings({schema_id: 'org.gnome.shell'});
     const syncRows = () => {
         const available = !extensionEnabled(shellSettings, V_SHELL_UUID);
