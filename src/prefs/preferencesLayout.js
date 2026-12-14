@@ -4,6 +4,8 @@
 import Adw from 'gi://Adw';
 import Gtk from 'gi://Gtk';
 
+import {gettext as _} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
+
 const CHILD_INDENT = 28;
 const STYLESHEET = `
 .simple-taskbar-thumbnail,
@@ -106,7 +108,7 @@ export class PreferencesLayout {
         });
         sidebarView.add_top_bar(this._sidebarHeader);
         this._sidebarPage = new Adw.NavigationPage({
-            title: window.title,
+            title: _('Simple Desktop'),
             child: sidebarView,
         });
 

@@ -199,7 +199,7 @@ export class PanelInteractionController {
 
         Main.notifyError(
             _('Unable to open Task Manager'),
-            _('Install a task manager such as Resources, or choose one in the Simple Taskbar settings')
+            _('Install a task manager such as Resources, or choose one in the Simple Desktop settings')
         );
     }
 

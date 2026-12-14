@@ -67,7 +67,7 @@ function parseProfile(contents, settings) {
         !profile.settings ||
         typeof profile.settings !== 'object' ||
         Array.isArray(profile.settings)) {
-        throw new Error(_('The selected file is not a valid Simple Taskbar profile.'));
+        throw new Error(_('The selected file is not a valid Simple Desktop profile.'));
     }
 
     const values = [];

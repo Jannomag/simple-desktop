@@ -10,7 +10,7 @@ import {gettext as _} from 'resource:///org/gnome/Shell/Extensions/js/extensions
 
 import {setButtonIcon} from './preferencesWidgets.js';
 
-const GITHUB_URL = 'https://github.com/Sultech/simple-taskbar';
+const GITHUB_URL = 'https://github.com/Sultech/simple-desktop';
 const ISSUES_URL = `${GITHUB_URL}/issues`;
 const COFFEE_URL = 'https://www.buymeacoffee.com/sultech';
 const CRYPTO_ADDRESS_ICON = 'send-to-symbolic';
@@ -62,12 +62,12 @@ function addHero(page, extensionPath) {
         margin_bottom: 12,
     });
     const logo = Gtk.Image.new_from_file(
-        `${extensionPath}/icons/simple-taskbar-logo.png`
+        `${extensionPath}/icons/simple-desktop-logo.png`
     );
     logo.set_pixel_size(128);
     heroBox.append(logo);
     heroBox.append(new Gtk.Label({
-        label: _('Simple Taskbar'),
+        label: _('Simple Desktop'),
         css_classes: ['title-1'],
         margin_top: 8,
     }));
@@ -98,7 +98,7 @@ function addLinks(page, window) {
         group,
         window,
         _('GitHub Repository'),
-        'github.com/Sultech/simple-taskbar',
+        'github.com/Sultech/simple-desktop',
         'system-software-install-symbolic',
         GITHUB_URL
     );
@@ -106,7 +106,7 @@ function addLinks(page, window) {
         group,
         window,
         _('Report an Issue'),
-        'github.com/Sultech/simple-taskbar/issues',
+        'github.com/Sultech/simple-desktop/issues',
         'dialog-warning-symbolic',
         ISSUES_URL
     );
@@ -151,7 +151,7 @@ function addCredits(page) {
     }));
     group.add(new Adw.ActionRow({
         title: _('License'),
-        subtitle: _('Simple Taskbar is distributed under GPL-2.0-or-later'),
+        subtitle: _('Simple Desktop is distributed under GPL-2.0-or-later'),
         icon_name: 'dialog-information-symbolic',
     }));
 }
@@ -159,7 +159,7 @@ function addCredits(page) {
 function addSupport(page, window) {
     const group = new Adw.PreferencesGroup({
         title: _('Support Development'),
-        description: _('If Simple Taskbar is useful to you, consider supporting its development.'),
+        description: _('If Simple Desktop is useful to you, consider supporting its development.'),
     });
     page.add(group);
 

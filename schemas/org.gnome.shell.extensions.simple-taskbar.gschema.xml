@@ -899,7 +899,7 @@
     </key>
     <key name="super-number-keybindings-enabled" type="b">
       <default>true</default>
-      <summary>Use Simple Taskbar behavior for Super+1 through Super+9</summary>
+      <summary>Use Simple Desktop behavior for Super+1 through Super+9</summary>
     </key>
     <key name="application-click-action" type="s">
       <choices>

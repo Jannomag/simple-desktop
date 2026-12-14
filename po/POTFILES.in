@@ -34,6 +34,7 @@ src/prefs/dockItemsPage.js
 src/prefs/panelModeGroup.js
 src/prefs/panelThicknessSizing.js
 src/prefs/preferencesDialogs.js
+src/prefs/preferencesLayout.js
 src/prefs/profileTransfer.js
 src/prefs/preferencesWidgets.js
 src/prefs/runningIndicatorPreview.js

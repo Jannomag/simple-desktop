@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="docs/images/simple-taskbar-banner.png" alt="Simple Taskbar — Make GNOME your own, showing Dock, taskbar and Windows XP styles" width="100%">
+<img src="docs/images/simple-desktop-banner.png" alt="Simple Desktop — Make GNOME your own, showing Dock, taskbar and Windows XP styles" width="100%">
 
-# Simple Taskbar
+# Simple Desktop
+
+*Formerly Simple Taskbar*
 
 **Make GNOME your own — taskbar, Dock and Start Menu layouts for GNOME Shell.**
 
@@ -13,12 +15,12 @@
 
 [![Downloads](https://img.shields.io/gnome-extensions/dt/simple-taskbar@sultech?style=flat-square&color=38bdf8)](https://extensions.gnome.org/extension/10448/simple-taskbar/)
 [![GNOME Shell](https://img.shields.io/badge/GNOME-48%20--%2051-a855f7?style=flat-square&logo=gnome&logoColor=white)](https://extensions.gnome.org/extension/10448/simple-taskbar/)
-[![Stars](https://img.shields.io/github/stars/Sultech/simple-taskbar?style=flat-square&color=eab308)](https://github.com/Sultech/simple-taskbar/stargazers)
+[![Stars](https://img.shields.io/github/stars/Sultech/simple-desktop?style=flat-square&color=eab308)](https://github.com/Sultech/simple-desktop/stargazers)
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/license-GPL--2.0--or--later-10b981?style=flat-square)](COPYING)
 
 </div>
 
-Simple Taskbar gives GNOME a familiar taskbar, an optional Dock and a Start Menu.
+Simple Desktop gives GNOME a familiar taskbar, an optional Dock and a Start Menu.
 Pin your favourite apps, preview open windows and choose a layout that suits you,
 while keeping GNOME's clock, calendar, Quick Settings and extension icons.
 Bring your desktop to life with macOS-style icon magnification and the Magic
@@ -29,8 +31,8 @@ Lamp animation when minimising and restoring windows.
   <tr>
     <td align="center">
       <a href="https://extensions.gnome.org/extension/10448/simple-taskbar/"><img
-        src="docs/images/readme-card-logo.png"
-        alt="Simple Taskbar logo"
+        src="docs/images/simple-desktop-readme-card-logo.png"
+        alt="Simple Desktop logo"
         width="56"
         align="absmiddle"></a>
       &nbsp;&nbsp;×&nbsp;&nbsp;
@@ -40,7 +42,7 @@ Lamp animation when minimising and restoring windows.
         width="56"
         align="absmiddle"></a>
       <p>
-        Recommended companion: <a href="https://github.com/Andbal23/dynamic-music-pill"><b>Dynamic Music Pill</b></a> — an adaptive media pill with visualizer and lyrics built to glide smoothly inside Simple Taskbar.
+        Recommended companion: <a href="https://github.com/Andbal23/dynamic-music-pill"><b>Dynamic Music Pill</b></a> — an adaptive media pill with visualizer and lyrics built to glide smoothly inside Simple Desktop.
       </p>
       <p>
         <a href="https://extensions.gnome.org/extension/9334/dynamic-music-pill/"><img
@@ -109,14 +111,14 @@ away and return.
 ## Install
 
 Install from [GNOME Extensions](https://extensions.gnome.org/extension/10448/simple-taskbar/)
-or search for **Simple Taskbar** in Extension Manager, then enable it.
+or search for **Simple Desktop** in Extension Manager, then enable it.
 
 ### Install from source
 
 To install the current source version:
 
-    git clone https://github.com/Sultech/simple-taskbar.git
-    cd simple-taskbar
+    git clone https://github.com/Sultech/simple-desktop.git
+    cd simple-desktop
     ./package.sh
     gnome-extensions install --force dist/simple-taskbar@sultech.shell-extension.zip
     gnome-extensions enable simple-taskbar@sultech
@@ -215,7 +217,7 @@ Default GNOME Panel mode can show labelled running windows on horizontal
 panels, with their own icon, interaction and indicator settings. In Dock mode,
 the GNOME panel and Dock have separate Overview options.
 
-Simple Taskbar follows GNOME's application favourites and their order, so
+Simple Desktop follows GNOME's application favourites and their order, so
 pinning anywhere updates the taskbar, the Dock and GNOME's own Dash together.
 
 ### Applications
@@ -281,7 +283,7 @@ pinning anywhere updates the taskbar, the Dock and GNOME's own Dash together.
 - **Dynamic transparency** for the taskbar and Dock independently, based on all windows,
   the focused application's windows, the focused window or maximized windows, with adjustable
   trigger distance, transparency when no window matches, and animation duration
-- **Blur My Shell** translucency and blur on primary and secondary panels, with Simple Taskbar's own background as the fallback on secondary panels
+- **Blur My Shell** translucency and blur on primary and secondary panels, with Simple Desktop's own background as the fallback on secondary panels
 
 ### Behaviour
 
@@ -404,25 +406,25 @@ the selected window when Alt is released.
 
 ## Using other extensions
 
-Simple Taskbar supports Blur My Shell styling and blur. Compatible desktop-icon
+Simple Desktop supports Blur My Shell styling and blur. Compatible desktop-icon
 extensions also let you add desktop shortcuts from the Start Menu.
 
-When V-Shell is enabled, Simple Taskbar leaves the app grid layout and Overview
+When V-Shell is enabled, Simple Desktop leaves the app grid layout and Overview
 window caption spacing to V-Shell, and keeps Super for the Start Menu.
 
-Dash to Panel is disabled while Simple Taskbar is active. Dash to Dock and
+Dash to Panel is disabled while Simple Desktop is active. Dash to Dock and
 Ubuntu Dock remain available in Default GNOME Panel mode, but are disabled in
 the other modes.
 
 ## Privacy
 
-Simple Taskbar does not collect telemetry or access the network. GNOME's search
+Simple Desktop does not collect telemetry or access the network. GNOME's search
 providers handle their own results; some can copy result text to the clipboard
 when you activate a result.
 
 ## Remove
 
-Disable Simple Taskbar and uninstall it through Extension Manager or the
+Disable Simple Desktop and uninstall it through Extension Manager or the
 GNOME Extensions app.
 
 <details>
@@ -490,6 +492,6 @@ scripts, translation sources and generated schema binaries are left out.
 
 ## Licence
 
-Simple Taskbar is distributed under
+Simple Desktop is distributed under
 [GPL-2.0-or-later](COPYING). Bundled third-party icon credits and trademark
 notices are listed in [ASSET-CREDITS.md](ASSET-CREDITS.md).

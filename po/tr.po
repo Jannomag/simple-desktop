@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 00:44+0000\n"
+"POT-Creation-Date: 2026-12-14 01:01+0000\n"
 "PO-Revision-Date: 2026-11-01 12:00+0300\n"
 "Last-Translator: resittv55 <250952342+resittv55@users.noreply.github.com>\n"
 "Language-Team: Turkish\n"
@@ -56,9 +56,9 @@ msgstr "Menüleri seç ve Başlat düğmesini ayarla"
 msgid "About"
 msgstr "Hakkında"
 
-#: src/prefs/aboutPage.js:70
-msgid "Simple Taskbar"
-msgstr "Simple Taskbar"
+#: src/prefs/aboutPage.js:70 src/prefs/preferencesLayout.js:111
+msgid "Simple Desktop"
+msgstr "Simple Desktop"
 
 #: src/prefs/aboutPage.js:75
 msgid "A configurable taskbar, GNOME panel, and Dock for GNOME Shell"
@@ -110,8 +110,8 @@ msgid "License"
 msgstr "Lisans"
 
 #: src/prefs/aboutPage.js:154
-msgid "Simple Taskbar is distributed under GPL-2.0-or-later"
-msgstr "Simple Taskbar, GPL-2.0-or-later lisansı altında dağıtılır"
+msgid "Simple Desktop is distributed under GPL-2.0-or-later"
+msgstr "Simple Desktop, GPL-2.0-or-later lisansı altında dağıtılır"
 
 #: src/prefs/aboutPage.js:161
 msgid "Support Development"
@@ -119,9 +119,9 @@ msgstr "Geliştirmeyi Destekle"
 
 #: src/prefs/aboutPage.js:162
 msgid ""
-"If Simple Taskbar is useful to you, consider supporting its development."
+"If Simple Desktop is useful to you, consider supporting its development."
 msgstr ""
-"Simple Taskbar işinize yarıyorsa geliştirilmesini desteklemeyi düşünün."
+"Simple Desktop işinize yarıyorsa geliştirilmesini desteklemeyi düşünün."
 
 #: src/prefs/aboutPage.js:169
 msgid "Buy Me a Coffee"
@@ -2764,8 +2764,8 @@ msgid "Choose a Folder"
 msgstr "Bir Klasör Seç"
 
 #: src/prefs/profileTransfer.js:70
-msgid "The selected file is not a valid Simple Taskbar profile."
-msgstr "Seçilen dosya geçerli bir Simple Taskbar profili değil."
+msgid "The selected file is not a valid Simple Desktop profile."
+msgstr "Seçilen dosya geçerli bir Simple Desktop profili değil."
 
 #: src/prefs/profileTransfer.js:82 src/prefs/profileTransfer.js:101
 msgid "The selected profile is invalid."
@@ -4101,9 +4101,9 @@ msgstr "Görev Yöneticisi açılamıyor"
 #: src/panel/panelInteractionController.js:202
 msgid ""
 "Install a task manager such as Resources, or choose one in the Simple "
-"Taskbar settings"
+"Desktop settings"
 msgstr ""
-"Resources gibi bir görev yöneticisi yükleyin veya Simple Taskbar "
+"Resources gibi bir görev yöneticisi yükleyin veya Simple Desktop "
 "ayarlarından birini seçin"
 
 #: src/popupMenuUtils.js:24

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 00:44+0000\n"
+"POT-Creation-Date: 2026-12-14 01:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -56,8 +56,8 @@ msgstr ""
 msgid "About"
 msgstr ""
 
-#: src/prefs/aboutPage.js:70
-msgid "Simple Taskbar"
+#: src/prefs/aboutPage.js:70 src/prefs/preferencesLayout.js:111
+msgid "Simple Desktop"
 msgstr ""
 
 #: src/prefs/aboutPage.js:75
@@ -107,7 +107,7 @@ msgid "License"
 msgstr ""
 
 #: src/prefs/aboutPage.js:154
-msgid "Simple Taskbar is distributed under GPL-2.0-or-later"
+msgid "Simple Desktop is distributed under GPL-2.0-or-later"
 msgstr ""
 
 #: src/prefs/aboutPage.js:161
@@ -116,7 +116,7 @@ msgstr ""
 
 #: src/prefs/aboutPage.js:162
 msgid ""
-"If Simple Taskbar is useful to you, consider supporting its development."
+"If Simple Desktop is useful to you, consider supporting its development."
 msgstr ""
 
 #: src/prefs/aboutPage.js:169
@@ -2661,7 +2661,7 @@ msgid "Choose a Folder"
 msgstr ""
 
 #: src/prefs/profileTransfer.js:70
-msgid "The selected file is not a valid Simple Taskbar profile."
+msgid "The selected file is not a valid Simple Desktop profile."
 msgstr ""
 
 #: src/prefs/profileTransfer.js:82 src/prefs/profileTransfer.js:101
@@ -3952,7 +3952,7 @@ msgstr ""
 #: src/panel/panelInteractionController.js:202
 msgid ""
 "Install a task manager such as Resources, or choose one in the Simple "
-"Taskbar settings"
+"Desktop settings"
 msgstr ""
 
 #: src/popupMenuUtils.js:24
