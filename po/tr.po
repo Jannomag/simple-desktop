@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 00:43+0000\n"
+"POT-Creation-Date: 2026-12-14 00:44+0000\n"
 "PO-Revision-Date: 2026-11-01 12:00+0300\n"
 "Last-Translator: resittv55 <250952342+resittv55@users.noreply.github.com>\n"
 "Language-Team: Turkish\n"
@@ -1984,7 +1984,7 @@ msgstr "Açık"
 msgid "Dark"
 msgstr "Koyu"
 
-#: src/prefs/panelPreferenceRows.js:73
+#: src/prefs/panelPreferenceRows.js:73 src/prefs/panelModeGroup.js:148
 msgid "Mode"
 msgstr "Mod"
 
@@ -2572,27 +2572,27 @@ msgstr "Varsayılan GNOME Paneli"
 msgid "Use the original GNOME panel with optional running window buttons"
 msgstr "İsteğe bağlı çalışan pencere düğmeleriyle özgün GNOME panelini kullan"
 
-#: src/prefs/panelModeGroup.js:119
+#: src/prefs/panelModeGroup.js:117
 msgid "Windows XP"
 msgstr "Windows XP"
 
-#: src/prefs/panelModeGroup.js:121
+#: src/prefs/panelModeGroup.js:119
 msgid "Apply a Windows XP-inspired taskbar style"
 msgstr "Windows XP esintili bir görev çubuğu stili uygula"
 
-#: src/prefs/panelModeGroup.js:125
+#: src/prefs/panelModeGroup.js:123
 msgid "Windows 10"
 msgstr "Windows 10"
 
-#: src/prefs/panelModeGroup.js:127
+#: src/prefs/panelModeGroup.js:125
 msgid "Apply a Windows 10-inspired taskbar style"
 msgstr "Windows 10 esintili bir görev çubuğu stili uygula"
 
-#: src/prefs/panelModeGroup.js:131
+#: src/prefs/panelModeGroup.js:129
 msgid "macOS Dock"
 msgstr "macOS Dock"
 
-#: src/prefs/panelModeGroup.js:133
+#: src/prefs/panelModeGroup.js:131
 msgid ""
 "Use a light Dock with magnification, Magic Lamp, and minimized window "
 "previews"
@@ -2601,39 +2601,35 @@ msgstr ""
 "bir Dock kullan"
 
 #: src/prefs/panelModeGroup.js:149
-msgid "Layouts"
-msgstr "Düzenler"
+msgid "Choose your desktop layout"
+msgstr "Masaüstü düzeninizi seç"
 
-#: src/prefs/panelModeGroup.js:156
-msgid "Styles"
-msgstr "Stiller"
-
-#: src/prefs/panelModeGroup.js:165
+#: src/prefs/panelModeGroup.js:158
 msgid "Overview"
 msgstr "Genel Bakış"
 
-#: src/prefs/panelModeGroup.js:170
+#: src/prefs/panelModeGroup.js:163
 msgid "Hide the Dash"
 msgstr "Dash'i Gizle"
 
-#: src/prefs/panelModeGroup.js:175
+#: src/prefs/panelModeGroup.js:168
 msgid ""
 "Hide the Overview Dash while applications are shown on the taskbar or Dock"
 msgstr ""
 "Uygulamalar görev çubuğunda veya Dock'ta gösterilirken Genel Bakış Dash'ini "
 "gizle"
 
-#: src/prefs/panelModeGroup.js:176
+#: src/prefs/panelModeGroup.js:169
 msgid ""
 "Hide the Overview Dash while applications are shown on the panel or Dock"
 msgstr ""
 "Uygulamalar panelde veya Dock'ta gösterilirken Genel Bakış Dash'ini gizle"
 
-#: src/prefs/panelModeGroup.js:180
+#: src/prefs/panelModeGroup.js:173
 msgid "Launch to Desktop"
 msgstr "Masaüstünde Başlat"
 
-#: src/prefs/panelModeGroup.js:181
+#: src/prefs/panelModeGroup.js:174
 msgid ""
 "Start the session on the desktop instead of the Overview; applies at the "
 "next login"
@@ -2641,15 +2637,15 @@ msgstr ""
 "Oturumu Genel Bakış yerine masaüstünde başlat; bir sonraki oturum açılışında "
 "geçerli olur"
 
-#: src/prefs/panelModeGroup.js:187 src/prefs/panelModeGroup.js:229
+#: src/prefs/panelModeGroup.js:180 src/prefs/panelModeGroup.js:222
 msgid "Running Windows"
 msgstr "Çalışan Pencereler"
 
-#: src/prefs/panelModeGroup.js:190
+#: src/prefs/panelModeGroup.js:183
 msgid "Show Running Windows"
 msgstr "Çalışan Pencereleri Göster"
 
-#: src/prefs/panelModeGroup.js:192
+#: src/prefs/panelModeGroup.js:185
 msgid ""
 "Show running windows with labels on horizontal default panels; their options "
 "are on the Apps pages"
@@ -2657,15 +2653,15 @@ msgstr ""
 "Yatay varsayılan panellerde çalışan pencereleri etiketlerle göster; "
 "seçenekleri Uygulamalar sayfalarındadır"
 
-#: src/prefs/panelModeGroup.js:195
+#: src/prefs/panelModeGroup.js:188
 msgid "Orientation"
 msgstr "Yönlendirme"
 
-#: src/prefs/panelModeGroup.js:200 src/prefs/panelModeGroup.js:234
+#: src/prefs/panelModeGroup.js:193 src/prefs/panelModeGroup.js:227
 msgid "Separate Settings When Vertical"
 msgstr "Dikeyken Ayrı Ayarlar"
 
-#: src/prefs/panelModeGroup.js:201
+#: src/prefs/panelModeGroup.js:194
 msgid ""
 "Keep one set of settings for the top and bottom edges and another for the "
 "left and right edges"
@@ -2673,15 +2669,15 @@ msgstr ""
 "Üst ve alt kenarlar için bir ayar kümesi, sol ve sağ kenarlar için başka bir "
 "ayar kümesi kullan"
 
-#: src/prefs/panelModeGroup.js:217
+#: src/prefs/panelModeGroup.js:210
 msgid "Separate Dock Settings When Vertical"
 msgstr "Dikeyken Ayrı Dock Ayarları"
 
-#: src/prefs/panelModeGroup.js:229
+#: src/prefs/panelModeGroup.js:222
 msgid "GNOME Panel"
 msgstr "GNOME Paneli"
 
-#: src/prefs/panelModeGroup.js:234
+#: src/prefs/panelModeGroup.js:227
 msgid "Separate Panel Settings When Vertical"
 msgstr "Dikeyken Ayrı Panel Ayarları"
 
@@ -4376,8 +4372,11 @@ msgstr "Spotlight gerekir"
 msgid "Start Menu Settings"
 msgstr "Başlat Menüsü Ayarları"
 
-#~ msgid "Choose your desktop layout"
-#~ msgstr "Masaüstü düzeninizi seç"
+#~ msgid "Layouts"
+#~ msgstr "Düzenler"
+
+#~ msgid "Styles"
+#~ msgstr "Stiller"
 
 #~ msgid "Unavailable while auto-hide or dodge windows is enabled"
 #~ msgstr "Otomatik gizleme veya pencerelerden kaçınma etkinken kullanılamaz"

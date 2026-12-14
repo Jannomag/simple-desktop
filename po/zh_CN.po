@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 00:43+0000\n"
+"POT-Creation-Date: 2026-12-14 00:44+0000\n"
 "PO-Revision-Date: 2026-08-08 22:01+0800\n"
 "Last-Translator: adogecheems <adogecheems@outlook.com>\n"
 "Language-Team: Chinese (simplified) <master@mmoe.work>\n"
@@ -1926,7 +1926,7 @@ msgstr "浅色"
 msgid "Dark"
 msgstr "深色"
 
-#: src/prefs/panelPreferenceRows.js:73
+#: src/prefs/panelPreferenceRows.js:73 src/prefs/panelModeGroup.js:148
 msgid "Mode"
 msgstr "模式"
 
@@ -2496,105 +2496,101 @@ msgstr "默认 GNOME 面板"
 msgid "Use the original GNOME panel with optional running window buttons"
 msgstr "使用原始 GNOME 面板，可选择显示运行窗口按钮"
 
-#: src/prefs/panelModeGroup.js:119
+#: src/prefs/panelModeGroup.js:117
 msgid "Windows XP"
 msgstr "Windows XP"
 
-#: src/prefs/panelModeGroup.js:121
+#: src/prefs/panelModeGroup.js:119
 msgid "Apply a Windows XP-inspired taskbar style"
 msgstr "使用 Windows XP 风格的任务栏样式"
 
-#: src/prefs/panelModeGroup.js:125
+#: src/prefs/panelModeGroup.js:123
 msgid "Windows 10"
 msgstr "Windows 10"
 
-#: src/prefs/panelModeGroup.js:127
+#: src/prefs/panelModeGroup.js:125
 msgid "Apply a Windows 10-inspired taskbar style"
 msgstr "使用 Windows 10 风格的任务栏样式"
 
-#: src/prefs/panelModeGroup.js:131
+#: src/prefs/panelModeGroup.js:129
 msgid "macOS Dock"
 msgstr "macOS Dock"
 
-#: src/prefs/panelModeGroup.js:133
+#: src/prefs/panelModeGroup.js:131
 msgid ""
 "Use a light Dock with magnification, Magic Lamp, and minimized window "
 "previews"
 msgstr "使用带有放大、神灯效果和最小化窗口预览的浅色 Dock"
 
 #: src/prefs/panelModeGroup.js:149
-msgid "Layouts"
-msgstr "布局"
+msgid "Choose your desktop layout"
+msgstr "选择桌面布局"
 
-#: src/prefs/panelModeGroup.js:156
-msgid "Styles"
-msgstr "样式"
-
-#: src/prefs/panelModeGroup.js:165
+#: src/prefs/panelModeGroup.js:158
 msgid "Overview"
 msgstr "概览"
 
-#: src/prefs/panelModeGroup.js:170
+#: src/prefs/panelModeGroup.js:163
 msgid "Hide the Dash"
 msgstr "隐藏停靠栏"
 
-#: src/prefs/panelModeGroup.js:175
+#: src/prefs/panelModeGroup.js:168
 msgid ""
 "Hide the Overview Dash while applications are shown on the taskbar or Dock"
 msgstr "在任务栏或 Dock 中显示应用时，隐藏概览中的停靠栏"
 
-#: src/prefs/panelModeGroup.js:176
+#: src/prefs/panelModeGroup.js:169
 msgid ""
 "Hide the Overview Dash while applications are shown on the panel or Dock"
 msgstr "当应用程序显示在面板或 Dock 上时隐藏概览中的 Dash"
 
-#: src/prefs/panelModeGroup.js:180
+#: src/prefs/panelModeGroup.js:173
 msgid "Launch to Desktop"
 msgstr "启动到桌面"
 
-#: src/prefs/panelModeGroup.js:181
+#: src/prefs/panelModeGroup.js:174
 msgid ""
 "Start the session on the desktop instead of the Overview; applies at the "
 "next login"
 msgstr "启动会话时进入桌面而非概览；将在下次登录时生效"
 
-#: src/prefs/panelModeGroup.js:187 src/prefs/panelModeGroup.js:229
+#: src/prefs/panelModeGroup.js:180 src/prefs/panelModeGroup.js:222
 msgid "Running Windows"
 msgstr "运行窗口"
 
-#: src/prefs/panelModeGroup.js:190
+#: src/prefs/panelModeGroup.js:183
 msgid "Show Running Windows"
 msgstr "显示运行窗口"
 
-#: src/prefs/panelModeGroup.js:192
+#: src/prefs/panelModeGroup.js:185
 msgid ""
 "Show running windows with labels on horizontal default panels; their options "
 "are on the Apps pages"
 msgstr "在水平默认面板上显示带标签的运行中窗口；其选项位于应用页面"
 
-#: src/prefs/panelModeGroup.js:195
+#: src/prefs/panelModeGroup.js:188
 msgid "Orientation"
 msgstr "方向"
 
-#: src/prefs/panelModeGroup.js:200 src/prefs/panelModeGroup.js:234
+#: src/prefs/panelModeGroup.js:193 src/prefs/panelModeGroup.js:227
 msgid "Separate Settings When Vertical"
 msgstr "垂直时使用单独的设置"
 
-#: src/prefs/panelModeGroup.js:201
+#: src/prefs/panelModeGroup.js:194
 msgid ""
 "Keep one set of settings for the top and bottom edges and another for the "
 "left and right edges"
 msgstr "顶部和底部边缘使用一组设置，左侧和右侧边缘使用另一组设置"
 
-#: src/prefs/panelModeGroup.js:217
+#: src/prefs/panelModeGroup.js:210
 msgid "Separate Dock Settings When Vertical"
 msgstr "垂直时使用单独的 Dock 设置"
 
-#: src/prefs/panelModeGroup.js:229
+#: src/prefs/panelModeGroup.js:222
 msgid "GNOME Panel"
 msgstr "GNOME 面板"
 
-#: src/prefs/panelModeGroup.js:234
+#: src/prefs/panelModeGroup.js:227
 msgid "Separate Panel Settings When Vertical"
 msgstr "垂直时使用单独的面板设置"
 
@@ -4226,8 +4222,11 @@ msgstr "需要 Spotlight"
 msgid "Start Menu Settings"
 msgstr "开始菜单设置"
 
-#~ msgid "Choose your desktop layout"
-#~ msgstr "选择桌面布局"
+#~ msgid "Layouts"
+#~ msgstr "布局"
+
+#~ msgid "Styles"
+#~ msgstr "样式"
 
 #~ msgid "Unavailable while auto-hide or dodge windows is enabled"
 #~ msgstr "启用自动隐藏或避让窗口时不可用"

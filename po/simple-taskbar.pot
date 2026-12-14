@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: simple-taskbar 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 00:43+0000\n"
+"POT-Creation-Date: 2026-12-14 00:44+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1924,7 +1924,7 @@ msgstr ""
 msgid "Dark"
 msgstr ""
 
-#: src/prefs/panelPreferenceRows.js:73
+#: src/prefs/panelPreferenceRows.js:73 src/prefs/panelModeGroup.js:148
 msgid "Mode"
 msgstr ""
 
@@ -2489,105 +2489,101 @@ msgstr ""
 msgid "Use the original GNOME panel with optional running window buttons"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:119
+#: src/prefs/panelModeGroup.js:117
 msgid "Windows XP"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:121
+#: src/prefs/panelModeGroup.js:119
 msgid "Apply a Windows XP-inspired taskbar style"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:125
+#: src/prefs/panelModeGroup.js:123
 msgid "Windows 10"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:127
+#: src/prefs/panelModeGroup.js:125
 msgid "Apply a Windows 10-inspired taskbar style"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:131
+#: src/prefs/panelModeGroup.js:129
 msgid "macOS Dock"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:133
+#: src/prefs/panelModeGroup.js:131
 msgid ""
 "Use a light Dock with magnification, Magic Lamp, and minimized window "
 "previews"
 msgstr ""
 
 #: src/prefs/panelModeGroup.js:149
-msgid "Layouts"
+msgid "Choose your desktop layout"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:156
-msgid "Styles"
-msgstr ""
-
-#: src/prefs/panelModeGroup.js:165
+#: src/prefs/panelModeGroup.js:158
 msgid "Overview"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:170
+#: src/prefs/panelModeGroup.js:163
 msgid "Hide the Dash"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:175
+#: src/prefs/panelModeGroup.js:168
 msgid ""
 "Hide the Overview Dash while applications are shown on the taskbar or Dock"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:176
+#: src/prefs/panelModeGroup.js:169
 msgid ""
 "Hide the Overview Dash while applications are shown on the panel or Dock"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:180
+#: src/prefs/panelModeGroup.js:173
 msgid "Launch to Desktop"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:181
+#: src/prefs/panelModeGroup.js:174
 msgid ""
 "Start the session on the desktop instead of the Overview; applies at the "
 "next login"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:187 src/prefs/panelModeGroup.js:229
+#: src/prefs/panelModeGroup.js:180 src/prefs/panelModeGroup.js:222
 msgid "Running Windows"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:190
+#: src/prefs/panelModeGroup.js:183
 msgid "Show Running Windows"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:192
+#: src/prefs/panelModeGroup.js:185
 msgid ""
 "Show running windows with labels on horizontal default panels; their options "
 "are on the Apps pages"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:195
+#: src/prefs/panelModeGroup.js:188
 msgid "Orientation"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:200 src/prefs/panelModeGroup.js:234
+#: src/prefs/panelModeGroup.js:193 src/prefs/panelModeGroup.js:227
 msgid "Separate Settings When Vertical"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:201
+#: src/prefs/panelModeGroup.js:194
 msgid ""
 "Keep one set of settings for the top and bottom edges and another for the "
 "left and right edges"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:217
+#: src/prefs/panelModeGroup.js:210
 msgid "Separate Dock Settings When Vertical"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:229
+#: src/prefs/panelModeGroup.js:222
 msgid "GNOME Panel"
 msgstr ""
 
-#: src/prefs/panelModeGroup.js:234
+#: src/prefs/panelModeGroup.js:227
 msgid "Separate Panel Settings When Vertical"
 msgstr ""
 

@@ -93,7 +93,7 @@ export function addModesPage({
         page,
     });
 
-    const layouts = [
+    const modes = [
         {
             value: PANEL_MODE_TASKBAR,
             label: _('Taskbar'),
@@ -112,8 +112,6 @@ export function addModesPage({
             draw: drawDefaultPanelMode,
             tooltip: _('Use the original GNOME panel with optional running window buttons'),
         },
-    ];
-    const styles = [
         {
             value: PANEL_MODE_WINDOWS_XP,
             label: _('Windows XP'),
@@ -146,19 +144,14 @@ export function addModesPage({
         icons: createAppIconPainter(area, connectSettings).paint,
         images: createStartImagePainter(area),
     });
-    const layoutCards = addChoiceCards(modesPage.addGroup({title: _('Layouts')}), {
-        choices: layouts,
+    const modeCards = addChoiceCards(modesPage.addGroup({
+        title: _('Mode'),
+        description: _('Choose your desktop layout'),
+    }), {
+        choices: modes,
         columns: 3,
         onSelected,
         connectSettings,
-        createPainters,
-    });
-    const styleCards = addChoiceCards(modesPage.addGroup({title: _('Styles')}), {
-        choices: styles,
-        columns: 3,
-        onSelected,
-        connectSettings,
-        buttonGroup: layoutCards.firstButton,
         createPainters,
     });
 
@@ -219,7 +212,7 @@ export function addModesPage({
     const syncModes = () => {
         const current = activeMode(settings);
         const dockMode = DOCK_MODES.includes(current);
-        (layoutCards.has(current) ? layoutCards : styleCards).setActive(current);
+        modeCards.setActive(current);
         for (const {dock, rows} of overviewRows) {
             for (const row of rows)
                 row.visible = dock === dockMode;

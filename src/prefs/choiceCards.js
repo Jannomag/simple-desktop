@@ -309,7 +309,7 @@ export function drawMacosDockMode(cr, width, height, palette) {
     });
 }
 
-export function addChoiceCards(group, {choices, columns, onSelected, connectSettings, buttonGroup = null, createPainters = null}) {
+export function addChoiceCards(group, {choices, columns, onSelected, connectSettings, createPainters = null}) {
     const styleManager = Adw.StyleManager.get_default();
     const container = new Gtk.Grid({
         column_spacing: CARD_SPACING,
@@ -317,7 +317,7 @@ export function addChoiceCards(group, {choices, columns, onSelected, connectSett
         column_homogeneous: true,
     });
     const cards = new Map();
-    let firstButton = buttonGroup;
+    let firstButton = null;
     let syncing = false;
     const syncSelection = () => {
         for (const {button, area, label} of cards.values()) {
@@ -386,8 +386,6 @@ export function addChoiceCards(group, {choices, columns, onSelected, connectSett
     connectSettings(styleManager, 'notify::dark', redraw);
 
     return {
-        firstButton,
-        has: value => cards.has(value),
         setActive: value => {
             syncing = true;
             cards.get(value).button.active = true;
