@@ -7,10 +7,10 @@ import Gtk from 'gi://Gtk';
 
 import Cairo from 'cairo';
 
-import {ExtensionPreferences} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
-
 import {iconDominantColor} from '../shared/iconColor.js';
 import {bundledStartIconFile, startButtonGIcon} from '../shared/startIcons.js';
+
+const EXTENSION_DIR = Gio.File.new_for_uri(import.meta.url).get_parent().get_parent().get_parent();
 
 export const PREVIEW_APP_ICONS = {
     editor: ['org.gnome.TextEditor', ['accessories-text-editor']],
@@ -87,7 +87,6 @@ function symbolicIconNode(theme, gicon, size, scale, direction, [red, green, blu
 
 export function createStartIconLookup(area, connectSettings, settings) {
     const theme = Gtk.IconTheme.get_for_display(area.get_display());
-    const extensionDir = ExtensionPreferences.lookupByURL(import.meta.url).dir;
     let image = null;
     const reset = () => {
         image = null;
@@ -104,7 +103,7 @@ export function createStartIconLookup(area, connectSettings, settings) {
         if (image && image.size === size && image.scale === scale && image.color === color)
             return image;
 
-        const node = symbolicIconNode(theme, startButtonGIcon(settings, extensionDir), size, scale, area.get_direction(), rgb);
+        const node = symbolicIconNode(theme, startButtonGIcon(settings, EXTENSION_DIR), size, scale, area.get_direction(), rgb);
         image = {node, size, scale, color};
         return image;
     };
@@ -112,7 +111,6 @@ export function createStartIconLookup(area, connectSettings, settings) {
 
 export function createStartImagePainter(area) {
     const theme = Gtk.IconTheme.get_for_display(area.get_display());
-    const extensionDir = ExtensionPreferences.lookupByURL(import.meta.url).dir;
     const symbolicImages = new Map();
     let xpButton = null;
     return {
@@ -120,7 +118,7 @@ export function createStartImagePainter(area) {
             const pixels = Math.round(Math.abs(cr.userToDeviceDistance(size, 0)[0]));
             let image = symbolicImages.get(location);
             if (image?.size !== pixels) {
-                const gicon = new Gio.FileIcon({file: bundledStartIconFile(extensionDir, location)});
+                const gicon = new Gio.FileIcon({file: bundledStartIconFile(EXTENSION_DIR, location)});
                 image = {node: symbolicIconNode(theme, gicon, pixels, 1, area.get_direction(), [1, 1, 1]), size: pixels};
                 symbolicImages.set(location, image);
             }
@@ -128,7 +126,7 @@ export function createStartImagePainter(area) {
         },
         xpButton: (cr, {x, y, width, height}) => {
             xpButton ??= Cairo.ImageSurface.createFromPNG(
-                extensionDir.get_child('icons').get_child('start').get_child('xp').get_child('start-button-normal.png').get_path());
+                EXTENSION_DIR.get_child('icons').get_child('start').get_child('xp').get_child('start-button-normal.png').get_path());
             cr.save();
             cr.translate(x, y);
             cr.scale(width / xpButton.getWidth(), height / xpButton.getHeight());
