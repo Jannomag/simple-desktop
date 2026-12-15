@@ -9,7 +9,8 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import {SafeInjectionManager} from '../injectionManager.js';
 import {V_SHELL_UUID, extensionIsActive} from './extensionState.js';
 
-const compareNames = (a, b) => a.name.localeCompare(b.name);
+const compareItems = (a, b) =>
+    (b instanceof AppDisplay.FolderIcon) - (a instanceof AppDisplay.FolderIcon) || a.name.localeCompare(b.name);
 
 function iconsWithoutFolders(view, icons) {
     const folderIcons = icons.filter(icon => icon instanceof AppDisplay.FolderIcon);
@@ -95,12 +96,12 @@ export class AppGridLayout {
             const loaded = original.call(this);
             const icons = contents.folders ? loaded : iconsWithoutFolders(this, loaded);
             contents.positions.clear();
-            icons.filter(icon => icon !== this._placeholder).sort(compareNames)
+            icons.filter(icon => icon !== this._placeholder).sort(compareItems)
                 .forEach((icon, index) => contents.positions.set(icon.id, index));
             return icons;
         });
         this._injectionManager.overrideMethod(appDisplay, '_compareItems', original => function (a, b) {
-            return contents.sorted ? compareNames(a, b) : original.call(this, a, b);
+            return contents.sorted ? compareItems(a, b) : original.call(this, a, b);
         });
         this._injectionManager.overrideMethod(appDisplay, '_getItemPosition', original => function (item) {
             if (!contents.sorted || item === this._placeholder)
