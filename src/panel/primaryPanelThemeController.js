@@ -180,10 +180,8 @@ export class PrimaryPanelThemeController {
         const floating = taskbarGeometryEnabled(this._settings);
         const monitor = Main.layoutManager.primaryMonitor;
         const radius = floating ? floatingPanelCornerRadius(this._settings, monitor) : 0;
-        const savedStyle = this._oldPanelStyle ?? '';
-        const baseStyle = floating
-            ? savedStyle.replace(/border-radius\s*:[^;]+;?/g, '').replace(/^[\s;]+|[\s;]+$/g, '')
-            : savedStyle.trim();
+        const baseStyle = (this._oldPanelStyle ?? '')
+            .replace(/border-radius\s*:[^;]+;?/g, '').replace(/^[\s;]+|[\s;]+$/g, '');
         if (floating)
             Main.panel.add_style_class_name('simple-taskbar-floating');
         else
