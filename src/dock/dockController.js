@@ -291,11 +291,6 @@ export class DockController {
                 ...borderEnabled ? [] : ['simple-taskbar-border-disabled'],
             ],
         });
-        if (this._settings.get_boolean('windows-xp-theme-enabled')) {
-            this._actor.set_style(Main.panel.get_style());
-            return;
-        }
-
         const blurActive = dockBlurActive || panelBlurActive;
         syncPanelBlurClasses(
             this._actor,
