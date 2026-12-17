@@ -18,6 +18,7 @@ import {
     getBlurMyShellSettings,
 } from '../shared/blurMyShellUtils.js';
 import {
+    blurMyShellTintsWithPipelines,
     getPanelBlur,
     panelBlurIsActive,
     refreshPanelBlurVisibility,
@@ -42,6 +43,7 @@ const BLUR_MY_SHELL_PANEL_KEYS = [
     'override-background-dynamically',
     'override-background-dynamically-mode',
     'style-panel',
+    'contrast-panel',
     'gradient-panel',
     'corner-radius',
     'rounded-corners',
@@ -294,7 +296,7 @@ export class PrimaryPanelThemeController {
             !panelBlurIsActive(Main.panel))
             return null;
 
-        return blurMyShellPanelStyle();
+        return blurMyShellPanelStyle(blurMyShellTintsWithPipelines());
     }
 
     _usesLightTheme() {

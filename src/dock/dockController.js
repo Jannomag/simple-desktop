@@ -7,10 +7,10 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 
 import {
     BLUR_MY_SHELL_DOCK_STYLES,
-    BLUR_MY_SHELL_DOCK_TRANSPARENT,
-    blurMyShellDockStyle,
+    blurMyShellTintsDock,
 } from '../shared/blurMyShellUtils.js';
 import {
+    blurMyShellTintsWithPipelines,
     dockBlurIsActive,
     panelBlurIsActive,
     syncPanelBlurCornerRadius,
@@ -295,8 +295,7 @@ export class DockController {
         syncPanelBlurClasses(
             this._actor,
             blurActive,
-            light && (!dockBlurActive ||
-                blurMyShellDockStyle() === BLUR_MY_SHELL_DOCK_TRANSPARENT),
+            light && (!dockBlurActive || !blurMyShellTintsDock(blurMyShellTintsWithPipelines())),
             dockBlurActive ? true : undefined
         );
         syncPanelBlurCornerRadius(this._actor, cornerRadius);
