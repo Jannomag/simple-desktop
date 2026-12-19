@@ -8,6 +8,18 @@ const WINDOWS_DATE_FORMATS = {
     'day-month-year': '%d/%m/%Y',
     'month-day-year': '%m/%d/%Y',
     'year-month-day': '%Y/%m/%d',
+    'day-month-year-dot': '%d.%m.%Y',
+    'month-day-year-dot': '%m.%d.%Y',
+    'year-month-day-dot': '%Y.%m.%d',
+    'day-month-year-dash': '%d-%m-%Y',
+    'month-day-year-dash': '%m-%d-%Y',
+    'year-month-day-dash': '%Y-%m-%d',
+    'dd.mm.yyyy': '%d.%m.%Y',
+    'mm.dd.yyyy': '%m.%d.%Y',
+    'yyyy.mm.dd': '%Y.%m.%d',
+    'dd-mm-yyyy': '%d-%m-%Y',
+    'mm-dd-yyyy': '%m-%d-%Y',
+    'yyyy-mm-dd': '%Y-%m-%d',
 };
 const GNOME_CLOCK_SEPARATOR = '\u2002';
 

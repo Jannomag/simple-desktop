@@ -57,6 +57,12 @@ export function addClockOptionRows(rows, settings, connectSettings) {
             {value: 'day-month-year', label: _('DD/MM/YYYY')},
             {value: 'month-day-year', label: _('MM/DD/YYYY')},
             {value: 'year-month-day', label: _('YYYY/MM/DD')},
+            {value: 'day-month-year-dot', label: _('DD.MM.YYYY')},
+            {value: 'month-day-year-dot', label: _('MM.DD.YYYY')},
+            {value: 'year-month-day-dot', label: _('YYYY.MM.DD')},
+            {value: 'day-month-year-dash', label: _('DD-MM-YYYY')},
+            {value: 'month-day-year-dash', label: _('MM-DD-YYYY')},
+            {value: 'year-month-day-dash', label: _('YYYY-MM-DD')},
         ],
     }, connectSettings);
     dateOrderRow.tooltip_text = _('Order of the day, month and year in the Windows-style clock');
