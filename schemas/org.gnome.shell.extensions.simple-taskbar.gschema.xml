@@ -1151,6 +1151,12 @@
         <choice value="day-month-year"/>
         <choice value="month-day-year"/>
         <choice value="year-month-day"/>
+        <choice value="day-month-year-dot"/>
+        <choice value="month-day-year-dot"/>
+        <choice value="year-month-day-dot"/>
+        <choice value="day-month-year-dash"/>
+        <choice value="month-day-year-dash"/>
+        <choice value="year-month-day-dash"/>
       </choices>
       <default>'day-month-year'</default>
       <summary>Date order in the Windows-style clock</summary>
